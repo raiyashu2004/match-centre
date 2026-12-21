@@ -1,0 +1,722 @@
+[
+  {
+    "id": 3825562,
+    "date": "2015-08-21",
+    "home": "Málaga",
+    "away": "Sevilla"
+  },
+  {
+    "id": 3825563,
+    "date": "2015-08-22",
+    "home": "Atlético Madrid",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 3825564,
+    "date": "2015-08-22",
+    "home": "RC Deportivo La Coruña",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": 3825565,
+    "date": "2015-08-22",
+    "home": "Espanyol",
+    "away": "Getafe"
+  },
+  {
+    "id": 3825566,
+    "date": "2015-08-22",
+    "home": "Rayo Vallecano",
+    "away": "Valencia"
+  },
+  {
+    "id": 266236,
+    "date": "2015-08-23",
+    "home": "Athletic Club",
+    "away": "Barcelona"
+  },
+  {
+    "id": 3825567,
+    "date": "2015-08-23",
+    "home": "Sporting Gijón",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 3825568,
+    "date": "2015-08-23",
+    "home": "Real Betis",
+    "away": "Villarreal"
+  },
+  {
+    "id": 3825569,
+    "date": "2015-08-23",
+    "home": "Levante UD",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 3825570,
+    "date": "2015-08-24",
+    "home": "Granada",
+    "away": "Eibar"
+  },
+  {
+    "id": 3825571,
+    "date": "2015-08-28",
+    "home": "Villarreal",
+    "away": "Espanyol"
+  },
+  {
+    "id": 267422,
+    "date": "2015-08-29",
+    "home": "Barcelona",
+    "away": "Málaga"
+  },
+  {
+    "id": 3825572,
+    "date": "2015-08-29",
+    "home": "Real Madrid",
+    "away": "Real Betis"
+  },
+  {
+    "id": 3825573,
+    "date": "2015-08-29",
+    "home": "Real Sociedad",
+    "away": "Sporting Gijón"
+  },
+  {
+    "id": 3825574,
+    "date": "2015-08-29",
+    "home": "Celta Vigo",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "id": 3825575,
+    "date": "2015-08-30",
+    "home": "Las Palmas",
+    "away": "Levante UD"
+  },
+  {
+    "id": 3825576,
+    "date": "2015-08-30",
+    "home": "Valencia",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": 3825577,
+    "date": "2015-08-30",
+    "home": "Getafe",
+    "away": "Granada"
+  },
+  {
+    "id": 3825578,
+    "date": "2015-08-30",
+    "home": "Eibar",
+    "away": "Athletic Club"
+  },
+  {
+    "id": 3825579,
+    "date": "2015-08-30",
+    "home": "Sevilla",
+    "away": "Atlético Madrid"
+  },
+  {
+    "id": 3825580,
+    "date": "2015-09-11",
+    "home": "Levante UD",
+    "away": "Sevilla"
+  },
+  {
+    "id": 266166,
+    "date": "2015-09-12",
+    "home": "Atlético Madrid",
+    "away": "Barcelona"
+  },
+  {
+    "id": 3825581,
+    "date": "2015-09-12",
+    "home": "Espanyol",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 3825582,
+    "date": "2015-09-12",
+    "home": "Real Betis",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": 3825583,
+    "date": "2015-09-12",
+    "home": "Sporting Gijón",
+    "away": "Valencia"
+  },
+  {
+    "id": 3825584,
+    "date": "2015-09-13",
+    "home": "Granada",
+    "away": "Villarreal"
+  },
+  {
+    "id": 3825585,
+    "date": "2015-09-13",
+    "home": "Celta Vigo",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 3825586,
+    "date": "2015-09-13",
+    "home": "Málaga",
+    "away": "Eibar"
+  },
+  {
+    "id": 3825587,
+    "date": "2015-09-13",
+    "home": "Athletic Club",
+    "away": "Getafe"
+  },
+  {
+    "id": 3825588,
+    "date": "2015-09-14",
+    "home": "Rayo Vallecano",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": 3825589,
+    "date": "2015-09-18",
+    "home": "Getafe",
+    "away": "Málaga"
+  },
+  {
+    "id": 3825590,
+    "date": "2015-09-19",
+    "home": "Real Madrid",
+    "away": "Granada"
+  },
+  {
+    "id": 3825591,
+    "date": "2015-09-19",
+    "home": "Valencia",
+    "away": "Real Betis"
+  },
+  {
+    "id": 3825592,
+    "date": "2015-09-19",
+    "home": "Real Sociedad",
+    "away": "Espanyol"
+  },
+  {
+    "id": 3825593,
+    "date": "2015-09-19",
+    "home": "Eibar",
+    "away": "Atlético Madrid"
+  },
+  {
+    "id": 266490,
+    "date": "2015-09-20",
+    "home": "Barcelona",
+    "away": "Levante UD"
+  },
+  {
+    "id": 3825594,
+    "date": "2015-09-20",
+    "home": "Sevilla",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 3825595,
+    "date": "2015-09-20",
+    "home": "Villarreal",
+    "away": "Athletic Club"
+  },
+  {
+    "id": 3825596,
+    "date": "2015-09-20",
+    "home": "RC Deportivo La Coruña",
+    "away": "Sporting Gijón"
+  },
+  {
+    "id": 3825597,
+    "date": "2015-09-20",
+    "home": "Las Palmas",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "id": 3825598,
+    "date": "2015-09-22",
+    "home": "Atlético Madrid",
+    "away": "Getafe"
+  },
+  {
+    "id": 3825599,
+    "date": "2015-09-22",
+    "home": "Espanyol",
+    "away": "Valencia"
+  },
+  {
+    "id": 3825892,
+    "date": "2015-09-22",
+    "home": "Granada",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": 266467,
+    "date": "2015-09-23",
+    "home": "Celta Vigo",
+    "away": "Barcelona"
+  },
+  {
+    "id": 3825600,
+    "date": "2015-09-23",
+    "home": "Málaga",
+    "away": "Villarreal"
+  },
+  {
+    "id": 3825601,
+    "date": "2015-09-23",
+    "home": "Rayo Vallecano",
+    "away": "Sporting Gijón"
+  },
+  {
+    "id": 3825602,
+    "date": "2015-09-23",
+    "home": "Athletic Club",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 3825848,
+    "date": "2015-09-23",
+    "home": "Levante UD",
+    "away": "Eibar"
+  },
+  {
+    "id": 3825895,
+    "date": "2015-09-23",
+    "home": "Las Palmas",
+    "away": "Sevilla"
+  },
+  {
+    "id": 3825603,
+    "date": "2015-09-24",
+    "home": "Real Betis",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": 3825604,
+    "date": "2015-09-25",
+    "home": "Valencia",
+    "away": "Granada"
+  },
+  {
+    "id": 267611,
+    "date": "2015-09-26",
+    "home": "Barcelona",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 3825605,
+    "date": "2015-09-26",
+    "home": "Sevilla",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "id": 3825606,
+    "date": "2015-09-26",
+    "home": "Real Madrid",
+    "away": "Málaga"
+  },
+  {
+    "id": 3825607,
+    "date": "2015-09-26",
+    "home": "Villarreal",
+    "away": "Atlético Madrid"
+  },
+  {
+    "id": 3825608,
+    "date": "2015-09-26",
+    "home": "Eibar",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 3825609,
+    "date": "2015-09-27",
+    "home": "Real Sociedad",
+    "away": "Athletic Club"
+  },
+  {
+    "id": 3825610,
+    "date": "2015-09-27",
+    "home": "Sporting Gijón",
+    "away": "Real Betis"
+  },
+  {
+    "id": 3825611,
+    "date": "2015-09-27",
+    "home": "RC Deportivo La Coruña",
+    "away": "Espanyol"
+  },
+  {
+    "id": 3825612,
+    "date": "2015-09-27",
+    "home": "Getafe",
+    "away": "Levante UD"
+  },
+  {
+    "id": 3825613,
+    "date": "2015-10-02",
+    "home": "Celta Vigo",
+    "away": "Getafe"
+  },
+  {
+    "id": 3825614,
+    "date": "2015-10-03",
+    "home": "Granada",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": 3825615,
+    "date": "2015-10-03",
+    "home": "Espanyol",
+    "away": "Sporting Gijón"
+  },
+  {
+    "id": 3825616,
+    "date": "2015-10-03",
+    "home": "Málaga",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": 3825617,
+    "date": "2015-10-03",
+    "home": "Sevilla",
+    "away": "Barcelona"
+  },
+  {
+    "id": 3825618,
+    "date": "2015-10-03",
+    "home": "Las Palmas",
+    "away": "Eibar"
+  },
+  {
+    "id": 3825619,
+    "date": "2015-10-04",
+    "home": "Levante UD",
+    "away": "Villarreal"
+  },
+  {
+    "id": 3825620,
+    "date": "2015-10-04",
+    "home": "Rayo Vallecano",
+    "away": "Real Betis"
+  },
+  {
+    "id": 3825621,
+    "date": "2015-10-04",
+    "home": "Atlético Madrid",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 3825622,
+    "date": "2015-10-04",
+    "home": "Athletic Club",
+    "away": "Valencia"
+  },
+  {
+    "id": 3825623,
+    "date": "2015-10-17",
+    "home": "Valencia",
+    "away": "Málaga"
+  },
+  {
+    "id": 3825624,
+    "date": "2015-10-17",
+    "home": "Eibar",
+    "away": "Sevilla"
+  },
+  {
+    "id": 3825625,
+    "date": "2015-10-17",
+    "home": "Real Madrid",
+    "away": "Levante UD"
+  },
+  {
+    "id": 3825626,
+    "date": "2015-10-17",
+    "home": "Real Betis",
+    "away": "Espanyol"
+  },
+  {
+    "id": 3825627,
+    "date": "2015-10-17",
+    "home": "Barcelona",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "id": 3825628,
+    "date": "2015-10-18",
+    "home": "Getafe",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 3825629,
+    "date": "2015-10-18",
+    "home": "Villarreal",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 3825630,
+    "date": "2015-10-18",
+    "home": "RC Deportivo La Coruña",
+    "away": "Athletic Club"
+  },
+  {
+    "id": 3825631,
+    "date": "2015-10-18",
+    "home": "Real Sociedad",
+    "away": "Atlético Madrid"
+  },
+  {
+    "id": 3825632,
+    "date": "2015-10-19",
+    "home": "Sporting Gijón",
+    "away": "Granada"
+  },
+  {
+    "id": 3825901,
+    "date": "2016-05-08",
+    "home": "Real Madrid",
+    "away": "Valencia"
+  },
+  {
+    "id": 3825904,
+    "date": "2016-05-08",
+    "home": "Eibar",
+    "away": "Real Betis"
+  },
+  {
+    "id": 3825849,
+    "date": "2016-05-13",
+    "home": "Valencia",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": 267506,
+    "date": "2016-05-14",
+    "home": "Granada",
+    "away": "Barcelona"
+  },
+  {
+    "id": 3825846,
+    "date": "2016-05-14",
+    "home": "RC Deportivo La Coruña",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 3825869,
+    "date": "2016-05-14",
+    "home": "Athletic Club",
+    "away": "Sevilla"
+  },
+  {
+    "id": 3825882,
+    "date": "2016-05-14",
+    "home": "Atlético Madrid",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 3825876,
+    "date": "2016-05-15",
+    "home": "Real Betis",
+    "away": "Getafe"
+  },
+  {
+    "id": 3825883,
+    "date": "2016-05-15",
+    "home": "Málaga",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 3825900,
+    "date": "2016-05-15",
+    "home": "Sporting Gijón",
+    "away": "Villarreal"
+  },
+  {
+    "id": 3825902,
+    "date": "2016-05-15",
+    "home": "Rayo Vallecano",
+    "away": "Levante UD"
+  },
+  {
+    "id": 3825908,
+    "date": "2016-05-15",
+    "home": "Espanyol",
+    "away": "Eibar"
+  },
+  {
+    "id": 267670,
+    "date": "2016-08-20",
+    "home": "Barcelona",
+    "away": "Real Betis"
+  },
+  {
+    "id": 266892,
+    "date": "2016-08-28",
+    "home": "Athletic Club",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266669,
+    "date": "2016-09-10",
+    "home": "Barcelona",
+    "away": "Deportivo Alavés"
+  },
+  {
+    "id": 267212,
+    "date": "2016-09-17",
+    "home": "Leganés",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267220,
+    "date": "2016-09-21",
+    "home": "Barcelona",
+    "away": "Atlético Madrid"
+  },
+  {
+    "id": 267492,
+    "date": "2016-10-15",
+    "home": "Barcelona",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": 266033,
+    "date": "2016-10-22",
+    "home": "Valencia",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267058,
+    "date": "2016-10-29",
+    "home": "Barcelona",
+    "away": "Granada"
+  },
+  {
+    "id": 266989,
+    "date": "2016-11-06",
+    "home": "Sevilla",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266191,
+    "date": "2016-11-27",
+    "home": "Real Sociedad",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267076,
+    "date": "2016-12-03",
+    "home": "Barcelona",
+    "away": "Real Madrid"
+  },
+  {
+    "id": 266357,
+    "date": "2016-12-10",
+    "home": "Osasuna",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266528,
+    "date": "2016-12-18",
+    "home": "Barcelona",
+    "away": "Espanyol"
+  },
+  {
+    "id": 266477,
+    "date": "2017-01-08",
+    "home": "Villarreal",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267395,
+    "date": "2017-01-14",
+    "home": "Barcelona",
+    "away": "Las Palmas"
+  },
+  {
+    "id": 266731,
+    "date": "2017-01-22",
+    "home": "Eibar",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266516,
+    "date": "2017-01-29",
+    "home": "Real Betis",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266874,
+    "date": "2017-02-04",
+    "home": "Barcelona",
+    "away": "Athletic Club"
+  },
+  {
+    "id": 266273,
+    "date": "2017-02-11",
+    "home": "Deportivo Alavés",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267596,
+    "date": "2017-02-19",
+    "home": "Barcelona",
+    "away": "Leganés"
+  },
+  {
+    "id": 267464,
+    "date": "2017-02-26",
+    "home": "Atlético Madrid",
+    "away": "Barcelona"
+  },
+  {
+    "id": 265952,
+    "date": "2017-03-01",
+    "home": "Barcelona",
+    "away": "Sporting Gijón"
+  },
+  {
+    "id": 266299,
+    "date": "2017-03-04",
+    "home": "Barcelona",
+    "away": "Celta Vigo"
+  },
+  {
+    "id": 267660,
+    "date": "2017-03-12",
+    "home": "RC Deportivo La Coruña",
+    "away": "Barcelona"
+  },
+  {
+    "id": 266440,
+    "date": "2017-03-19",
+    "home": "Barcelona",
+    "away": "Valencia"
+  },
+  {
+    "id": 266280,
+    "date": "2017-04-05",
+    "home": "Barcelona",
+    "away": "Sevilla"
+  },
+  {
+    "id": 267590,
+    "date": "2017-04-08",
+    "home": "Málaga",
+    "away": "Barcelona"
+  },
+  {
+    "id": 267373,
+    "date": "2017-04-15",
+    "home": "Barcelona",
+    "away": "Real Sociedad"
+  }
+]

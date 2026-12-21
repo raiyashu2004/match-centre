@@ -1,0 +1,5 @@
+# Optional. Install into a separate Python 3.12 environment.
+ultralytics==8.4.251
+lap==0.5.14
+opencv-python>=4.10
+pandas==2.2.3

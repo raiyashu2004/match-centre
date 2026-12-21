@@ -1,0 +1,666 @@
+change_type,gameTime,label,position,replay,link,half,seconds
+smooth,1 - 00:01,Spider camera,1713,real-time,,1,1.713
+smooth,1 - 00:24,Main camera center,24922,real-time,,1,24.922
+abrupt,1 - 00:26,Close-up player or field referee,26584,real-time,,1,26.584
+smooth,1 - 00:31,Main camera center,31608,real-time,,1,31.608
+abrupt,1 - 00:34,Close-up side staff,34509,real-time,,1,34.509
+abrupt,1 - 00:51,Main camera center,51767,real-time,,1,51.767
+smooth,1 - 00:58,Close-up side staff,58273,real-time,,1,58.273
+smooth,1 - 01:34,Main camera center,94675,real-time,,1,94.675
+abrupt,1 - 01:36,Close-up player or field referee,96420,real-time,,1,96.42
+smooth,1 - 01:42,Main camera center,102621,real-time,,1,102.621
+abrupt,1 - 01:43,Close-up player or field referee,103519,real-time,,1,103.519
+logo,1 - 02:00,Main camera center,120574,real-time,,1,120.574
+abrupt,1 - 02:05,Other,125167,real-time,,1,125.167
+abrupt,1 - 02:12,,132653,real-time,,1,132.653
+abrupt,1 - 02:16,Other,136718,real-time,,1,136.718
+abrupt,1 - 02:29,Main camera center,149310,real-time,,1,149.31
+smooth,1 - 02:31,Close-up player or field referee,151312,real-time,,1,151.312
+abrupt,1 - 02:34,Close-up player or field referee,154325,real-time,,1,154.325
+smooth,1 - 02:37,Main camera center,157863,real-time,,1,157.863
+abrupt,1 - 02:40,Close-up player or field referee,160295,real-time,,1,160.295
+smooth,1 - 03:36,Main camera center,216656,real-time,,1,216.656
+logo,1 - 03:39,Close-up player or field referee,219680,real-time,,1,219.68
+abrupt,1 - 03:48,Other,228449,real-time,,1,228.449
+abrupt,1 - 03:52,Other,232890,real-time,,1,232.89
+abrupt,1 - 03:57,Other,237887,real-time,,1,237.887
+abrupt,1 - 04:25,Main camera center,265149,real-time,,1,265.149
+smooth,1 - 04:31,Close-up side staff,271074,real-time,,1,271.074
+abrupt,1 - 05:04,Main camera center,304230,real-time,,1,304.23
+smooth,1 - 05:06,Close-up player or field referee,306678,real-time,,1,306.678
+abrupt,1 - 05:17,Main camera center,317785,real-time,,1,317.785
+abrupt,1 - 05:20,Close-up player or field referee,320564,real-time,,1,320.564
+abrupt,1 - 05:25,Main camera center,325090,real-time,,1,325.09
+logo,1 - 05:31,Close-up player or field referee,331032,real-time,,1,331.032
+logo,1 - 05:35,Main behind the goal,335933,replay,"{'half': '1', 'label': 'Shots on target', 'position': '322502', 'team': 'home', 'time': '05:22', 'visibility': 'visible'}",1,335.933
+abrupt,1 - 06:17,Main camera center,377818,real-time,,1,377.818
+logo,1 - 06:21,Close-up player or field referee,381454,real-time,,1,381.454
+logo,1 - 06:28,Main camera left,388111,replay,"{'half': '1', 'label': 'Offside', 'position': '372072', 'team': 'away', 'time': '06:12', 'visibility': 'visible'}",1,388.111
+abrupt,1 - 06:44,Main camera center,404591,real-time,,1,404.591
+logo,1 - 06:52,Close-up player or field referee,412288,real-time,,1,412.288
+logo,1 - 06:58,Main camera right,418109,replay,"{'half': '1', 'label': 'Offside', 'position': '401266', 'team': 'home', 'time': '06:41', 'visibility': 'visible'}",1,418.109
+abrupt,1 - 07:21,Main camera center,441896,real-time,,1,441.896
+abrupt,1 - 07:23,Close-up player or field referee,443572,real-time,,1,443.572
+abrupt,1 - 07:26,Main camera center,446650,real-time,,1,446.65
+smooth,1 - 07:29,Close-up player or field referee,449149,real-time,,1,449.149
+logo,1 - 07:33,Close-up side staff,453734,real-time,,1,453.734
+smooth,1 - 07:37,Close-up player or field referee,457537,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '445537', 'team': 'not applicable', 'time': '07:25', 'visibility': 'not applicable'}",1,457.537
+logo,1 - 07:42,Close-up player or field referee,462166,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '445537', 'team': 'not applicable', 'time': '07:25', 'visibility': 'not applicable'}",1,462.166
+abrupt,1 - 09:19,Main camera center,559298,real-time,,1,559.298
+abrupt,1 - 09:23,Close-up player or field referee,563115,real-time,,1,563.115
+smooth,1 - 09:27,Close-up side staff,567011,real-time,,1,567.011
+smooth,1 - 09:28,Main camera center,568917,real-time,,1,568.917
+smooth,1 - 09:34,Close-up player or field referee,574220,real-time,,1,574.22
+smooth,1 - 10:10,Main camera center,610939,real-time,,1,610.939
+abrupt,1 - 10:14,Close-up player or field referee,614079,real-time,,1,614.079
+abrupt,1 - 10:15,Close-up player or field referee,615539,real-time,,1,615.539
+logo,1 - 10:18,Close-up player or field referee,618613,real-time,,1,618.613
+smooth,1 - 10:24,Spider camera,624605,replay,"{'half': '1', 'label': 'Shots off target', 'position': '608694', 'team': 'away', 'time': '10:08', 'visibility': 'visible'}",1,624.605
+smooth,1 - 10:29,Close-up player or field referee,629711,replay,"{'half': '1', 'label': 'Shots off target', 'position': '608694', 'team': 'away', 'time': '10:08', 'visibility': 'visible'}",1,629.711
+smooth,1 - 10:36,Close-up behind the goal,636654,replay,"{'half': '1', 'label': 'Shots on target', 'position': '322502', 'team': 'home', 'time': '05:22', 'visibility': 'visible'}",1,636.654
+logo,1 - 10:40,Close-up player or field referee,640536,replay,"{'half': '1', 'label': 'Shots on target', 'position': '322502', 'team': 'home', 'time': '05:22', 'visibility': 'visible'}",1,640.536
+abrupt,1 - 11:05,Main camera center,665847,real-time,,1,665.847
+smooth,1 - 11:09,Main camera center,669324,real-time,,1,669.324
+abrupt,1 - 11:42,Main camera center,702209,real-time,,1,702.209
+abrupt,1 - 11:43,Close-up player or field referee,703643,real-time,,1,703.643
+abrupt,1 - 11:52,Close-up player or field referee,712576,real-time,,1,712.576
+logo,1 - 11:55,Close-up player or field referee,715936,real-time,,1,715.936
+logo,1 - 12:09,Close-up player or field referee,729468,replay,"{'half': '1', 'label': 'Foul', 'position': '698523', 'team': 'home', 'time': '11:38', 'visibility': 'visible'}",1,729.468
+smooth,1 - 12:23,Main camera center,743086,real-time,,1,743.086
+smooth,1 - 12:25,Close-up player or field referee,745835,real-time,,1,745.835
+abrupt,1 - 12:36,Main camera center,756001,real-time,,1,756.001
+logo,1 - 12:40,Close-up side staff,760185,real-time,,1,760.185
+smooth,1 - 12:54,Close-up player or field referee,774732,replay,"{'half': '1', 'label': 'Foul', 'position': '698523', 'team': 'home', 'time': '11:38', 'visibility': 'visible'}",1,774.732
+logo,1 - 12:59,Close-up side staff,779075,replay,"{'half': '1', 'label': 'Foul', 'position': '698523', 'team': 'home', 'time': '11:38', 'visibility': 'visible'}",1,779.075
+smooth,1 - 13:16,Main camera center,796059,real-time,,1,796.059
+smooth,1 - 13:19,Close-up player or field referee,799664,real-time,,1,799.664
+abrupt,1 - 13:33,Main camera center,813457,real-time,,1,813.457
+smooth,1 - 13:37,Close-up player or field referee,817804,real-time,,1,817.804
+logo,1 - 13:46,Main camera right,826413,replay,"{'half': '1', 'label': 'Offside', 'position': '808032', 'team': 'home', 'time': '13:28', 'visibility': 'visible'}",1,826.413
+smooth,1 - 15:00,Main camera center,900891,real-time,,1,900.891
+smooth,1 - 15:03,Close-up player or field referee,903986,real-time,,1,903.986
+abrupt,1 - 15:07,Main camera center,907988,real-time,,1,907.988
+smooth,1 - 15:11,Close-up side staff,911590,real-time,,1,911.59
+abrupt,1 - 15:14,Main camera center,914684,real-time,,1,914.684
+abrupt,1 - 15:18,Close-up player or field referee,918862,real-time,,1,918.862
+abrupt,1 - 15:51,Main camera center,951110,real-time,,1,951.11
+abrupt,1 - 15:53,Close-up player or field referee,953800,real-time,,1,953.8
+abrupt,1 - 15:56,Main camera center,956069,real-time,,1,956.069
+abrupt,1 - 15:58,Close-up player or field referee,958443,real-time,,1,958.443
+smooth,1 - 16:54,Main camera center,1014837,real-time,,1,1014.837
+abrupt,1 - 16:57,Close-up player or field referee,1017214,real-time,,1,1017.214
+abrupt,1 - 17:17,Main camera center,1037214,real-time,,1,1037.214
+abrupt,1 - 17:21,Close-up player or field referee,1041102,real-time,,1,1041.102
+logo,1 - 17:24,Close-up player or field referee,1044520,real-time,,1,1044.52
+abrupt,1 - 17:35,Other,1055536,real-time,,1,1055.536
+abrupt,1 - 17:41,Other,1061246,real-time,,1,1061.246
+abrupt,1 - 17:57,Main camera center,1077172,real-time,,1,1077.172
+abrupt,1 - 18:00,Close-up player or field referee,1080292,real-time,,1,1080.292
+abrupt,1 - 18:09,Main camera center,1089968,real-time,,1,1089.968
+smooth,1 - 18:16,Close-up player or field referee,1096230,real-time,,1,1096.23
+abrupt,1 - 18:18,Close-up player or field referee,1098516,real-time,,1,1098.516
+logo,1 - 19:11,Main camera center,1151797,real-time,,1,1151.797
+smooth,1 - 19:18,Main camera left,1158095,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '1088425', 'team': 'not applicable', 'time': '18:08', 'visibility': 'not applicable'}",1,1158.095
+smooth,1 - 19:22,Close-up player or field referee,1162026,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '1088425', 'team': 'not applicable', 'time': '18:08', 'visibility': 'not applicable'}",1,1162.026
+smooth,1 - 19:24,Close-up player or field referee,1164943,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '1088425', 'team': 'not applicable', 'time': '18:08', 'visibility': 'not applicable'}",1,1164.943
+logo,1 - 19:31,Spider camera,1171065,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1074825', 'team': 'home', 'time': '17:54', 'visibility': 'visible'}",1,1171.065
+abrupt,1 - 19:43,Main camera center,1183841,real-time,,1,1183.841
+abrupt,1 - 19:45,Close-up player or field referee,1185159,real-time,,1,1185.159
+abrupt,1 - 19:54,Main camera center,1194823,real-time,,1,1194.823
+smooth,1 - 19:58,Close-up player or field referee,1198195,real-time,,1,1198.195
+smooth,1 - 20:01,Main camera center,1201102,real-time,,1,1201.102
+smooth,1 - 20:02,Close-up player or field referee,1202816,real-time,,1,1202.816
+abrupt,1 - 20:04,Close-up player or field referee,1204233,real-time,,1,1204.233
+logo,1 - 20:11,Close-up player or field referee,1211646,real-time,,1,1211.646
+abrupt,1 - 20:18,Other,1218372,real-time,,1,1218.372
+abrupt,1 - 20:25,Other,1225468,real-time,,1,1225.468
+abrupt,1 - 20:31,Other,1231860,real-time,,1,1231.86
+smooth,1 - 20:34,Main camera center,1234906,real-time,,1,1234.906
+smooth,1 - 20:37,Close-up player or field referee,1237445,real-time,,1,1237.445
+abrupt,1 - 20:41,Close-up player or field referee,1241496,real-time,,1,1241.496
+smooth,1 - 20:46,Close-up player or field referee,1246757,real-time,,1,1246.757
+smooth,1 - 20:57,Close-up player or field referee,1257100,real-time,,1,1257.1
+logo,1 - 21:00,Close-up player or field referee,1260566,real-time,,1,1260.566
+smooth,1 - 21:05,Close-up behind the goal,1265904,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1074825', 'team': 'home', 'time': '17:54', 'visibility': 'visible'}",1,1265.904
+smooth,1 - 21:14,Close-up behind the goal,1274988,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1074825', 'team': 'home', 'time': '17:54', 'visibility': 'visible'}",1,1274.988
+logo,1 - 21:21,Close-up player or field referee,1281984,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1074825', 'team': 'home', 'time': '17:54', 'visibility': 'visible'}",1,1281.984
+smooth,1 - 21:28,Main camera center,1288471,real-time,,1,1288.471
+abrupt,1 - 21:33,Spider camera,1293637,real-time,,1,1293.637
+smooth,1 - 21:50,Main camera center,1310383,real-time,,1,1310.383
+abrupt,1 - 21:52,Close-up player or field referee,1312537,real-time,,1,1312.537
+abrupt,1 - 21:55,Close-up player or field referee,1315245,real-time,,1,1315.245
+abrupt,1 - 21:56,Close-up player or field referee,1316371,real-time,,1,1316.371
+smooth,1 - 22:17,Main camera center,1337629,real-time,,1,1337.629
+smooth,1 - 22:20,Close-up player or field referee,1340808,real-time,,1,1340.808
+smooth,1 - 22:25,Main camera center,1345833,real-time,,1,1345.833
+smooth,1 - 22:27,Close-up player or field referee,1347353,real-time,,1,1347.353
+smooth,1 - 22:33,Main camera center,1353298,real-time,,1,1353.298
+abrupt,1 - 22:34,Close-up player or field referee,1354509,real-time,,1,1354.509
+abrupt,1 - 22:38,Close-up player or field referee,1358487,real-time,,1,1358.487
+smooth,1 - 22:42,Close-up player or field referee,1362301,real-time,,1,1362.301
+abrupt,1 - 22:58,Main camera center,1378042,real-time,,1,1378.042
+abrupt,1 - 23:01,Close-up player or field referee,1381948,real-time,,1,1381.948
+abrupt,1 - 23:11,Main camera center,1391133,real-time,,1,1391.133
+abrupt,1 - 23:13,Close-up player or field referee,1393569,real-time,,1,1393.569
+smooth,1 - 23:19,Main camera center,1399952,real-time,,1,1399.952
+smooth,1 - 23:22,Close-up player or field referee,1402604,real-time,,1,1402.604
+abrupt,1 - 23:24,Close-up side staff,1404192,real-time,,1,1404.192
+smooth,1 - 23:26,Close-up player or field referee,1406105,real-time,,1,1406.105
+logo,1 - 23:30,Close-up player or field referee,1410300,real-time,,1,1410.3
+smooth,1 - 23:38,Close-up player or field referee,1418803,replay,"{'half': '1', 'label': 'Shots off target', 'position': '1397918', 'team': 'home', 'time': '23:17', 'visibility': 'visible'}",1,1418.803
+smooth,1 - 23:47,Main camera right,1427536,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1307976', 'team': 'home', 'time': '21:47', 'visibility': 'visible'}",1,1427.536
+logo,1 - 23:52,Close-up behind the goal,1432403,replay,"{'half': '1', 'label': 'Shots on target', 'position': '1307976', 'team': 'home', 'time': '21:47', 'visibility': 'visible'}",1,1432.403
+abrupt,1 - 24:21,Main camera center,1461920,real-time,,1,1461.92
+smooth,1 - 24:24,Close-up side staff,1464482,real-time,,1,1464.482
+smooth,1 - 24:26,Close-up side staff,1466612,real-time,,1,1466.612
+abrupt,1 - 25:13,Main camera center,1513698,real-time,,1,1513.698
+abrupt,1 - 25:16,Close-up player or field referee,1516066,real-time,,1,1516.066
+logo,1 - 25:21,Close-up player or field referee,1521904,real-time,,1,1521.904
+logo,1 - 25:27,Close-up player or field referee,1527954,replay,"{'half': '1', 'label': 'Foul', 'position': '1509583', 'team': 'home', 'time': '25:09', 'visibility': 'visible'}",1,1527.954
+smooth,1 - 25:38,Other,1538038,replay,"{'half': '1', 'label': 'Shots off target', 'position': '1397918', 'team': 'home', 'time': '23:17', 'visibility': 'visible'}",1,1538.038
+logo,1 - 25:41,Close-up player or field referee,1541511,real-time,,1,1541.511
+abrupt,1 - 27:00,Main camera center,1620079,real-time,,1,1620.079
+abrupt,1 - 27:02,Close-up player or field referee,1622366,real-time,,1,1622.366
+abrupt,1 - 27:08,Main camera center,1628635,real-time,,1,1628.635
+smooth,1 - 27:10,Close-up player or field referee,1630453,real-time,,1,1630.453
+smooth,1 - 27:16,Close-up player or field referee,1636667,real-time,,1,1636.667
+logo,1 - 27:19,Close-up player or field referee,1639031,real-time,,1,1639.031
+logo,1 - 27:25,Close-up behind the goal,1645399,replay,"{'half': '1', 'label': 'Ball out of play', 'position': '1626627', 'team': 'not applicable', 'time': '27:06', 'visibility': 'not applicable'}",1,1645.399
+smooth,1 - 27:27,Main camera center,1647683,real-time,,1,1647.683
+smooth,1 - 27:37,Close-up behind the goal,1657867,real-time,,1,1657.867
+smooth,1 - 27:52,Main camera center,1672507,real-time,,1,1672.507
+abrupt,1 - 27:56,Close-up player or field referee,1676980,real-time,,1,1676.98
+smooth,1 - 28:00,Public,1680798,real-time,,1,1680.798
+smooth,1 - 28:02,Close-up player or field referee,1682048,real-time,,1,1682.048
+smooth,1 - 28:03,Close-up player or field referee,1683435,real-time,,1,1683.435
+abrupt,1 - 28:06,Public,1686234,real-time,,1,1686.234
+smooth,1 - 28:10,Close-up player or field referee,1690969,real-time,,1,1690.969
+abrupt,1 - 28:12,Close-up player or field referee,1692286,real-time,,1,1692.286
+abrupt,1 - 28:16,Close-up player or field referee,1696563,real-time,,1,1696.563
+logo,1 - 28:19,Close-up player or field referee,1699521,real-time,,1,1699.521
+smooth,1 - 28:33,Main camera right,1713316,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,1713.316
+smooth,1 - 28:42,Close-up behind the goal,1722380,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,1722.38
+smooth,1 - 28:52,Close-up behind the goal,1732425,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,1732.425
+smooth,1 - 28:58,Inside the goal,1738045,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,1738.045
+smooth,1 - 29:07,Close-up player or field referee,1747941,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,1747.941
+abrupt,1 - 31:09,Main camera center,1869465,real-time,,1,1869.465
+smooth,1 - 31:10,Close-up player or field referee,1870839,real-time,,1,1870.839
+smooth,1 - 31:15,Close-up side staff,1875044,real-time,,1,1875.044
+logo,1 - 31:23,Close-up player or field referee,1883276,real-time,,1,1883.276
+smooth,1 - 31:29,Close-up player or field referee,1889088,replay,"{'half': '1', 'label': 'Foul', 'position': '1865774', 'team': 'home', 'time': '31:05', 'visibility': 'visible'}",1,1889.088
+logo,1 - 31:33,Close-up side staff,1893572,replay,"{'half': '1', 'label': 'Foul', 'position': '1865774', 'team': 'home', 'time': '31:05', 'visibility': 'visible'}",1,1893.572
+smooth,1 - 32:10,Main camera center,1930187,real-time,,1,1930.187
+abrupt,1 - 32:12,Close-up player or field referee,1932970,real-time,,1,1932.97
+abrupt,1 - 32:15,Close-up side staff,1935051,real-time,,1,1935.051
+abrupt,1 - 32:16,Close-up player or field referee,1936991,real-time,,1,1936.991
+smooth,1 - 32:18,Close-up player or field referee,1938721,real-time,,1,1938.721
+smooth,1 - 32:21,Close-up side staff,1941024,real-time,,1,1941.024
+smooth,1 - 32:24,Public,1944314,real-time,,1,1944.314
+smooth,1 - 32:27,Close-up player or field referee,1947183,real-time,,1,1947.183
+smooth,1 - 32:29,Public,1949455,real-time,,1,1949.455
+abrupt,1 - 32:30,Close-up player or field referee,1950934,real-time,,1,1950.934
+abrupt,1 - 32:31,Close-up player or field referee,1951794,real-time,,1,1951.794
+smooth,1 - 32:33,Close-up player or field referee,1953313,real-time,,1,1953.313
+abrupt,1 - 32:37,Close-up player or field referee,1957903,real-time,,1,1957.903
+logo,1 - 32:41,Close-up player or field referee,1961147,real-time,,1,1961.147
+smooth,1 - 32:49,Main camera right,1969795,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,1969.795
+smooth,1 - 32:56,Close-up behind the goal,1976174,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,1976.174
+smooth,1 - 33:04,Close-up behind the goal,1984310,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,1984.31
+smooth,1 - 33:09,Close-up player or field referee,1989790,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,1989.79
+logo,1 - 33:15,Close-up player or field referee,1995065,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,1995.065
+abrupt,1 - 33:25,Main camera center,2005564,real-time,,1,2005.564
+abrupt,1 - 33:26,Close-up side staff,2006292,real-time,,1,2006.292
+smooth,1 - 33:30,Close-up player or field referee,2010093,real-time,,1,2010.093
+smooth,1 - 33:32,Main camera center,2012443,real-time,,1,2012.443
+smooth,1 - 33:36,Close-up player or field referee,2016579,real-time,,1,2016.579
+smooth,1 - 34:06,Main camera center,2046155,real-time,,1,2046.155
+smooth,1 - 34:08,Close-up player or field referee,2048980,real-time,,1,2048.98
+logo,1 - 34:11,Close-up player or field referee,2051822,real-time,,1,2051.822
+logo,1 - 34:19,Spider camera,2059374,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,2059.374
+smooth,1 - 35:04,Main camera center,2104411,real-time,,1,2104.411
+smooth,1 - 35:07,Close-up player or field referee,2107104,real-time,,1,2107.104
+abrupt,1 - 35:26,Main camera center,2126123,real-time,,1,2126.123
+abrupt,1 - 35:27,Close-up player or field referee,2127072,real-time,,1,2127.072
+logo,1 - 35:30,Close-up player or field referee,2130076,real-time,,1,2130.076
+smooth,1 - 35:34,Spider camera,2134887,replay,"{'half': '1', 'label': 'Shots on target', 'position': '2117321', 'team': 'home', 'time': '35:17', 'visibility': 'visible'}",1,2134.887
+smooth,1 - 35:41,Close-up behind the goal,2141453,replay,"{'half': '1', 'label': 'Shots on target', 'position': '2117321', 'team': 'home', 'time': '35:17', 'visibility': 'visible'}",1,2141.453
+logo,1 - 35:47,Close-up player or field referee,2147238,replay,"{'half': '1', 'label': 'Shots on target', 'position': '2117321', 'team': 'home', 'time': '35:17', 'visibility': 'visible'}",1,2147.238
+smooth,1 - 35:49,Main camera center,2149203,real-time,,1,2149.203
+abrupt,1 - 35:56,Close-up player or field referee,2156404,real-time,,1,2156.404
+smooth,1 - 35:59,Close-up side staff,2159854,real-time,,1,2159.854
+smooth,1 - 36:07,Other,2167324,real-time,,1,2167.324
+smooth,1 - 36:09,Close-up player or field referee,2169127,real-time,,1,2169.127
+logo,1 - 36:18,Close-up side staff,2178102,real-time,,1,2178.102
+smooth,1 - 36:31,Other,2191675,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,2191.675
+logo,1 - 36:35,Close-up player or field referee,2195753,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,2195.753
+smooth,1 - 36:49,Main camera right,2209465,replay,"{'half': '1', 'label': 'Goal', 'position': '1667797', 'team': 'home', 'time': '27:47', 'visibility': 'visible'}",1,2209.465
+smooth,1 - 37:05,Close-up player or field referee,2225000,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,2225.0
+smooth,1 - 37:09,Inside the goal,2229526,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,2229.526
+smooth,1 - 37:14,Close-up player or field referee,2234520,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,2234.52
+logo,1 - 37:18,Close-up side staff,2238522,replay,"{'half': '1', 'label': 'Goal', 'position': '1928761', 'team': 'away', 'time': '32:08', 'visibility': 'visible'}",1,2238.522
+smooth,1 - 37:31,Main camera center,2251137,real-time,,1,2251.137
+smooth,1 - 37:38,Close-up player or field referee,2258524,real-time,,1,2258.524
+abrupt,1 - 38:09,Main camera center,2289424,real-time,,1,2289.424
+abrupt,1 - 38:13,Close-up player or field referee,2293312,real-time,,1,2293.312
+smooth,1 - 38:16,Close-up side staff,2296506,real-time,,1,2296.506
+abrupt,1 - 38:18,Main camera center,2298050,real-time,,1,2298.05
+logo,1 - 38:22,Close-up player or field referee,2302342,real-time,,1,2302.342
+smooth,1 - 38:26,Close-up player or field referee,2306690,replay,"{'half': '1', 'label': 'Foul', 'position': '2284543', 'team': 'away', 'time': '38:04', 'visibility': 'visible'}",1,2306.69
+logo,1 - 38:33,Close-up player or field referee,2313625,replay,"{'half': '1', 'label': 'Foul', 'position': '2284543', 'team': 'away', 'time': '38:04', 'visibility': 'visible'}",1,2313.625
+smooth,1 - 38:37,Main camera center,2317009,real-time,,1,2317.009
+abrupt,1 - 38:43,Close-up player or field referee,2323477,real-time,,1,2323.477
+abrupt,1 - 38:48,Close-up player or field referee,2328646,real-time,,1,2328.646
+abrupt,1 - 39:15,Main camera center,2355347,real-time,,1,2355.347
+smooth,1 - 39:17,Close-up player or field referee,2357201,real-time,,1,2357.201
+smooth,1 - 39:18,Close-up player or field referee,2358864,real-time,,1,2358.864
+abrupt,1 - 40:08,Main camera center,2408512,real-time,,1,2408.512
+abrupt,1 - 40:13,Close-up player or field referee,2413577,real-time,,1,2413.577
+logo,1 - 40:17,Close-up player or field referee,2417797,real-time,,1,2417.797
+smooth,1 - 40:24,Spider camera,2424418,replay,"{'half': '1', 'label': 'Shots off target', 'position': '2405491', 'team': 'away', 'time': '40:05', 'visibility': 'visible'}",1,2424.418
+smooth,1 - 40:28,Close-up behind the goal,2428609,replay,"{'half': '1', 'label': 'Shots off target', 'position': '2405491', 'team': 'away', 'time': '40:05', 'visibility': 'visible'}",1,2428.609
+logo,1 - 40:32,Close-up side staff,2432085,replay,"{'half': '1', 'label': 'Shots off target', 'position': '2405491', 'team': 'away', 'time': '40:05', 'visibility': 'visible'}",1,2432.085
+smooth,1 - 42:18,Main camera center,2538499,real-time,,1,2538.499
+abrupt,1 - 42:20,Close-up player or field referee,2540874,real-time,,1,2540.874
+abrupt,1 - 42:33,Main camera center,2553226,real-time,,1,2553.226
+smooth,1 - 42:36,Close-up player or field referee,2556093,real-time,,1,2556.093
+abrupt,1 - 42:43,Main camera center,2563128,real-time,,1,2563.128
+smooth,1 - 42:47,Close-up player or field referee,2567362,real-time,,1,2567.362
+abrupt,1 - 43:20,Main camera center,2600725,real-time,,1,2600.725
+logo,1 - 43:24,Close-up player or field referee,2604551,real-time,,1,2604.551
+smooth,1 - 43:35,Main camera left,2615352,replay,"{'half': '1', 'label': 'Shots off target', 'position': '2560202', 'team': 'away', 'time': '42:40', 'visibility': 'visible'}",1,2615.352
+logo,1 - 43:41,Close-up side staff,2621008,replay,"{'half': '1', 'label': 'Shots off target', 'position': '2560202', 'team': 'away', 'time': '42:40', 'visibility': 'visible'}",1,2621.008
+abrupt,1 - 44:03,Main camera center,2643192,real-time,,1,2643.192
+smooth,1 - 44:11,Close-up player or field referee,2651856,real-time,,1,2651.856
+smooth,1 - 44:30,Main camera center,2670163,real-time,,1,2670.163
+smooth,1 - 44:31,Close-up side staff,2671803,real-time,,1,2671.803
+abrupt,1 - 45:00,Main camera center,2700003,real-time,,1,2700.003
+abrupt,2 - 00:47,Main camera center,47928,real-time,,2,47.928
+abrupt,2 - 00:49,Close-up player or field referee,49478,real-time,,2,49.478
+abrupt,2 - 00:55,Main camera center,55579,real-time,,2,55.579
+smooth,2 - 00:56,Close-up player or field referee,56814,real-time,,2,56.814
+logo,2 - 01:01,Close-up player or field referee,61768,real-time,,2,61.768
+logo,2 - 01:07,Close-up player or field referee,67091,replay,"{'half': '2', 'label': 'Foul', 'position': '51229', 'team': 'home', 'time': '00:51', 'visibility': 'visible'}",2,67.091
+abrupt,2 - 01:32,Main camera center,92626,real-time,,2,92.626
+smooth,2 - 01:35,Close-up player or field referee,95248,real-time,,2,95.248
+smooth,2 - 01:43,Main camera center,103365,real-time,,2,103.365
+abrupt,2 - 01:44,Close-up player or field referee,104404,real-time,,2,104.404
+smooth,2 - 01:45,Close-up player or field referee,105292,real-time,,2,105.292
+abrupt,2 - 01:47,Close-up player or field referee,107944,real-time,,2,107.944
+logo,2 - 01:51,Close-up player or field referee,111296,real-time,,2,111.296
+smooth,2 - 01:59,Spider camera,119527,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '101029', 'team': 'not applicable', 'time': '01:41', 'visibility': 'not applicable'}",2,119.527
+logo,2 - 02:04,Close-up behind the goal,124369,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '101029', 'team': 'not applicable', 'time': '01:41', 'visibility': 'not applicable'}",2,124.369
+abrupt,2 - 02:15,Main camera center,135108,real-time,,2,135.108
+smooth,2 - 02:17,Close-up player or field referee,137817,real-time,,2,137.817
+smooth,2 - 02:57,Main camera center,177470,real-time,,2,177.47
+smooth,2 - 03:00,Close-up player or field referee,180185,real-time,,2,180.185
+smooth,2 - 03:02,Close-up player or field referee,182395,real-time,,2,182.395
+logo,2 - 03:06,Close-up player or field referee,186324,real-time,,2,186.324
+logo,2 - 03:10,Close-up behind the goal,190349,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '176325', 'team': 'not applicable', 'time': '02:56', 'visibility': 'not applicable'}",2,190.349
+smooth,2 - 03:34,Main camera center,214430,real-time,,2,214.43
+logo,2 - 03:38,Close-up player or field referee,218005,real-time,,2,218.005
+logo,2 - 03:46,Close-up player or field referee,226681,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '198549', 'team': 'not applicable', 'time': '03:18', 'visibility': 'not applicable'}",2,226.681
+abrupt,2 - 03:54,Main camera center,234855,real-time,,2,234.855
+smooth,2 - 03:55,Close-up side staff,235923,real-time,,2,235.923
+smooth,2 - 03:58,Close-up player or field referee,238983,real-time,,2,238.983
+logo,2 - 04:04,Close-up player or field referee,244162,real-time,,2,244.162
+smooth,2 - 04:11,Close-up player or field referee,251979,replay,"{'half': '2', 'label': 'Corner', 'position': '227017', 'team': 'home', 'time': '03:47', 'visibility': 'visible'}",2,251.979
+smooth,2 - 04:16,Inside the goal,256681,replay,"{'half': '2', 'label': 'Corner', 'position': '227017', 'team': 'home', 'time': '03:47', 'visibility': 'visible'}",2,256.681
+logo,2 - 04:20,Inside the goal,260989,replay,"{'half': '2', 'label': 'Corner', 'position': '227017', 'team': 'home', 'time': '03:47', 'visibility': 'visible'}",2,260.989
+abrupt,2 - 04:28,Main camera center,268542,real-time,,2,268.542
+smooth,2 - 04:30,Close-up player or field referee,270209,real-time,,2,270.209
+smooth,2 - 04:38,Close-up player or field referee,278654,real-time,,2,278.654
+logo,2 - 04:43,Close-up player or field referee,283820,real-time,,2,283.82
+smooth,2 - 04:47,Close-up player or field referee,287774,replay,"{'half': '2', 'label': 'Foul', 'position': '265688', 'team': 'home', 'time': '04:25', 'visibility': 'visible'}",2,287.774
+logo,2 - 04:52,Close-up player or field referee,292626,replay,"{'half': '2', 'label': 'Foul', 'position': '265688', 'team': 'home', 'time': '04:25', 'visibility': 'visible'}",2,292.626
+smooth,2 - 05:03,Main camera center,303455,real-time,,2,303.455
+abrupt,2 - 05:04,Close-up player or field referee,304860,real-time,,2,304.86
+smooth,2 - 05:15,Main camera center,315486,real-time,,2,315.486
+logo,2 - 05:20,Close-up player or field referee,320665,real-time,,2,320.665
+logo,2 - 05:29,Main camera right,329313,replay,"{'half': '2', 'label': 'Offside', 'position': '312889', 'team': 'away', 'time': '05:12', 'visibility': 'visible'}",2,329.313
+smooth,2 - 05:36,Main camera center,336517,real-time,,2,336.517
+smooth,2 - 05:39,Close-up player or field referee,339204,real-time,,2,339.204
+smooth,2 - 06:20,Main camera center,380146,real-time,,2,380.146
+smooth,2 - 06:20,Close-up player or field referee,380938,real-time,,2,380.938
+abrupt,2 - 06:59,Main camera center,419470,real-time,,2,419.47
+abrupt,2 - 07:04,Close-up player or field referee,424225,real-time,,2,424.225
+smooth,2 - 07:07,Close-up player or field referee,427230,real-time,,2,427.23
+logo,2 - 07:11,Close-up player or field referee,431403,real-time,,2,431.403
+smooth,2 - 07:19,Close-up player or field referee,439365,replay,"{'half': '2', 'label': 'Foul', 'position': '412561', 'team': 'home', 'time': '06:52', 'visibility': 'visible'}",2,439.365
+logo,2 - 07:22,Close-up player or field referee,442999,replay,"{'half': '2', 'label': 'Foul', 'position': '412561', 'team': 'home', 'time': '06:52', 'visibility': 'visible'}",2,442.999
+abrupt,2 - 08:07,Main camera center,487189,real-time,,2,487.189
+logo,2 - 08:10,Close-up player or field referee,490357,real-time,,2,490.357
+smooth,2 - 08:18,Main camera left,498274,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '483971', 'team': 'not applicable', 'time': '08:03', 'visibility': 'not applicable'}",2,498.274
+logo,2 - 08:22,Close-up behind the goal,502306,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '483971', 'team': 'not applicable', 'time': '08:03', 'visibility': 'not applicable'}",2,502.306
+abrupt,2 - 08:34,Main camera center,514607,real-time,,2,514.607
+abrupt,2 - 08:36,Close-up player or field referee,516764,real-time,,2,516.764
+smooth,2 - 08:39,Close-up side staff,519195,real-time,,2,519.195
+abrupt,2 - 08:40,Close-up player or field referee,520133,real-time,,2,520.133
+logo,2 - 08:43,Close-up player or field referee,523050,real-time,,2,523.05
+logo,2 - 08:48,Main behind the goal,528696,replay,"{'half': '2', 'label': 'Shots off target', 'position': '510948', 'team': 'home', 'time': '08:30', 'visibility': 'visible'}",2,528.696
+smooth,2 - 09:23,Main camera center,563577,real-time,,2,563.577
+abrupt,2 - 09:25,Close-up player or field referee,565901,real-time,,2,565.901
+smooth,2 - 09:49,Main camera center,589154,real-time,,2,589.154
+smooth,2 - 09:51,Close-up player or field referee,591324,real-time,,2,591.324
+logo,2 - 09:54,Close-up player or field referee,594347,real-time,,2,594.347
+logo,2 - 09:59,Close-up player or field referee,599919,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '588589', 'team': 'not applicable', 'time': '09:48', 'visibility': 'not applicable'}",2,599.919
+smooth,2 - 10:20,Main camera center,620735,real-time,,2,620.735
+smooth,2 - 10:22,Close-up player or field referee,622244,real-time,,2,622.244
+abrupt,2 - 10:36,Main camera center,636300,real-time,,2,636.3
+abrupt,2 - 10:37,Close-up player or field referee,637279,real-time,,2,637.279
+abrupt,2 - 10:38,Close-up player or field referee,638213,real-time,,2,638.213
+smooth,2 - 10:39,Close-up player or field referee,639963,real-time,,2,639.963
+abrupt,2 - 10:42,Close-up player or field referee,642058,real-time,,2,642.058
+logo,2 - 10:44,Close-up player or field referee,644826,real-time,,2,644.826
+smooth,2 - 10:50,Close-up player or field referee,650018,replay,"{'half': '2', 'label': 'Foul', 'position': '631643', 'team': 'home', 'time': '10:31', 'visibility': 'visible'}",2,650.018
+smooth,2 - 10:56,Main camera right,656126,replay,"{'half': '2', 'label': 'Shots on target', 'position': '616420', 'team': 'away', 'time': '10:16', 'visibility': 'visible'}",2,656.126
+logo,2 - 11:03,Close-up behind the goal,663235,real-time,,2,663.235
+abrupt,2 - 11:06,Main camera center,666686,real-time,,2,666.686
+smooth,2 - 11:16,Close-up behind the goal,676369,real-time,,2,676.369
+smooth,2 - 11:17,Close-up player or field referee,677635,real-time,,2,677.635
+smooth,2 - 11:19,Close-up player or field referee,679431,real-time,,2,679.431
+abrupt,2 - 11:22,Main camera center,682282,real-time,,2,682.282
+abrupt,2 - 11:23,Close-up player or field referee,683530,real-time,,2,683.53
+abrupt,2 - 11:25,Close-up player or field referee,685572,real-time,,2,685.572
+abrupt,2 - 11:27,Main camera center,687871,real-time,,2,687.871
+smooth,2 - 11:29,Close-up player or field referee,689312,real-time,,2,689.312
+smooth,2 - 11:33,Main camera center,693927,real-time,,2,693.927
+smooth,2 - 11:39,Close-up player or field referee,699909,real-time,,2,699.909
+logo,2 - 11:46,Close-up side staff,706533,real-time,,2,706.533
+logo,2 - 11:53,Close-up behind the goal,713312,real-time,,2,713.312
+smooth,2 - 12:12,Main camera center,732607,real-time,,2,732.607
+smooth,2 - 12:14,Close-up player or field referee,734188,real-time,,2,734.188
+abrupt,2 - 12:16,Close-up player or field referee,736606,real-time,,2,736.606
+abrupt,2 - 12:22,Main camera center,742877,real-time,,2,742.877
+smooth,2 - 12:25,Close-up player or field referee,745405,real-time,,2,745.405
+smooth,2 - 12:35,Main camera center,755082,real-time,,2,755.082
+smooth,2 - 12:37,Close-up player or field referee,757955,real-time,,2,757.955
+abrupt,2 - 12:51,Main camera center,771141,real-time,,2,771.141
+smooth,2 - 12:53,Close-up player or field referee,773317,real-time,,2,773.317
+logo,2 - 12:55,Close-up player or field referee,775976,real-time,,2,775.976
+abrupt,2 - 13:03,Other,783581,real-time,,2,783.581
+abrupt,2 - 13:06,Other,786958,real-time,,2,786.958
+abrupt,2 - 13:08,Main camera center,788414,real-time,,2,788.414
+abrupt,2 - 13:15,Close-up behind the goal,795251,real-time,,2,795.251
+smooth,2 - 13:19,Main camera center,799483,real-time,,2,799.483
+smooth,2 - 13:20,Close-up player or field referee,800741,real-time,,2,800.741
+smooth,2 - 13:27,Main camera center,807353,real-time,,2,807.353
+abrupt,2 - 13:29,Close-up player or field referee,809201,real-time,,2,809.201
+logo,2 - 13:36,Main camera center,816482,real-time,,2,816.482
+smooth,2 - 13:40,Main camera right,820081,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,820.081
+smooth,2 - 13:44,Close-up behind the goal,824283,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,824.283
+smooth,2 - 13:48,Close-up behind the goal,828814,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,828.814
+logo,2 - 13:52,Inside the goal,832639,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,832.639
+smooth,2 - 14:27,Main camera center,867624,real-time,,2,867.624
+logo,2 - 14:32,Close-up player or field referee,872080,real-time,,2,872.08
+smooth,2 - 14:35,Goal line technology camera,875833,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,875.833
+smooth,2 - 14:40,Close-up player or field referee,880375,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,880.375
+smooth,2 - 14:45,Close-up player or field referee,885622,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,885.622
+logo,2 - 14:50,Close-up player or field referee,890582,replay,"{'half': '2', 'label': 'Corner', 'position': '801090', 'team': 'away', 'time': '13:21', 'visibility': 'visible'}",2,890.582
+smooth,2 - 16:02,Main camera center,962002,real-time,,2,962.002
+smooth,2 - 16:03,Close-up side staff,963765,real-time,,2,963.765
+smooth,2 - 16:09,Close-up side staff,969700,real-time,,2,969.7
+smooth,2 - 16:13,Other,973701,real-time,,2,973.701
+smooth,2 - 16:23,Main camera center,983854,real-time,,2,983.854
+smooth,2 - 16:26,Close-up player or field referee,986773,real-time,,2,986.773
+smooth,2 - 16:43,Close-up player or field referee,1003209,real-time,,2,1003.209
+logo,2 - 16:49,Close-up player or field referee,1009470,real-time,,2,1009.47
+logo,2 - 16:56,Close-up player or field referee,1016197,replay,"{'half': '2', 'label': 'Foul', 'position': '977832', 'team': 'away', 'time': '16:17', 'visibility': 'visible'}",2,1016.197
+smooth,2 - 17:08,Main camera center,1028903,real-time,,2,1028.903
+abrupt,2 - 17:12,Close-up player or field referee,1032665,real-time,,2,1032.665
+smooth,2 - 17:24,Main camera center,1044159,real-time,,2,1044.159
+smooth,2 - 17:26,Close-up player or field referee,1046370,real-time,,2,1046.37
+abrupt,2 - 17:39,Main camera center,1059828,real-time,,2,1059.828
+abrupt,2 - 17:41,Close-up player or field referee,1061196,real-time,,2,1061.196
+abrupt,2 - 17:49,Main camera center,1069876,real-time,,2,1069.876
+abrupt,2 - 17:53,Close-up player or field referee,1073263,real-time,,2,1073.263
+abrupt,2 - 17:55,Close-up player or field referee,1075901,real-time,,2,1075.901
+logo,2 - 17:58,Close-up player or field referee,1078254,real-time,,2,1078.254
+smooth,2 - 18:04,Close-up behind the goal,1084587,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '1067764', 'team': 'not applicable', 'time': '17:47', 'visibility': 'not applicable'}",2,1084.587
+logo,2 - 18:11,Main camera left,1091739,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '1067764', 'team': 'not applicable', 'time': '17:47', 'visibility': 'not applicable'}",2,1091.739
+abrupt,2 - 18:46,Main camera center,1126932,real-time,,2,1126.932
+abrupt,2 - 18:49,Close-up player or field referee,1129026,real-time,,2,1129.026
+abrupt,2 - 18:50,Close-up player or field referee,1130539,real-time,,2,1130.539
+abrupt,2 - 19:10,Main camera center,1150829,real-time,,2,1150.829
+smooth,2 - 19:14,Close-up player or field referee,1154081,real-time,,2,1154.081
+abrupt,2 - 19:15,Main camera center,1155794,real-time,,2,1155.794
+abrupt,2 - 19:18,Close-up side staff,1158291,real-time,,2,1158.291
+abrupt,2 - 19:19,Close-up side staff,1159678,real-time,,2,1159.678
+abrupt,2 - 19:53,Main camera center,1193812,real-time,,2,1193.812
+abrupt,2 - 19:55,Close-up player or field referee,1195329,real-time,,2,1195.329
+abrupt,2 - 19:57,Close-up player or field referee,1197181,real-time,,2,1197.181
+abrupt,2 - 20:26,Main camera center,1226680,real-time,,2,1226.68
+smooth,2 - 20:30,Close-up player or field referee,1230642,real-time,,2,1230.642
+abrupt,2 - 20:48,Main camera center,1248143,real-time,,2,1248.143
+smooth,2 - 20:50,Close-up player or field referee,1250295,real-time,,2,1250.295
+abrupt,2 - 20:55,Main camera center,1255608,real-time,,2,1255.608
+smooth,2 - 21:02,Close-up player or field referee,1262062,real-time,,2,1262.062
+logo,2 - 21:05,Close-up player or field referee,1265628,real-time,,2,1265.628
+smooth,2 - 21:16,Main camera left,1276014,replay,"{'half': '2', 'label': 'Shots off target', 'position': '1253596', 'team': 'home', 'time': '20:53', 'visibility': 'visible'}",2,1276.014
+logo,2 - 21:20,Close-up player or field referee,1280682,replay,"{'half': '2', 'label': 'Shots off target', 'position': '1253596', 'team': 'home', 'time': '20:53', 'visibility': 'visible'}",2,1280.682
+abrupt,2 - 21:44,Main camera center,1304997,real-time,,2,1304.997
+smooth,2 - 21:48,Close-up player or field referee,1308896,real-time,,2,1308.896
+abrupt,2 - 21:51,Close-up player or field referee,1311730,real-time,,2,1311.73
+logo,2 - 21:58,Close-up player or field referee,1318194,real-time,,2,1318.194
+logo,2 - 22:07,Main camera left,1327394,replay,"{'half': '2', 'label': 'Offside', 'position': '1302513', 'team': 'home', 'time': '21:42', 'visibility': 'visible'}",2,1327.394
+abrupt,2 - 22:26,Main camera center,1346115,real-time,,2,1346.115
+smooth,2 - 22:30,Close-up player or field referee,1350001,real-time,,2,1350.001
+smooth,2 - 22:32,Close-up player or field referee,1352967,real-time,,2,1352.967
+smooth,2 - 22:34,Close-up player or field referee,1354217,real-time,,2,1354.217
+logo,2 - 22:37,Close-up player or field referee,1357339,real-time,,2,1357.339
+logo,2 - 22:44,Close-up player or field referee,1364945,replay,"{'half': '2', 'label': 'Shots on target', 'position': '1344010', 'team': 'away', 'time': '22:24', 'visibility': 'visible'}",2,1364.945
+logo,2 - 22:48,Close-up behind the goal,1368949,replay,"{'half': '2', 'label': 'Shots on target', 'position': '1344010', 'team': 'away', 'time': '22:24', 'visibility': 'visible'}",2,1368.949
+abrupt,2 - 22:51,Main camera center,1371158,real-time,,2,1371.158
+smooth,2 - 22:53,Close-up player or field referee,1373420,real-time,,2,1373.42
+smooth,2 - 23:34,Main camera center,1414885,real-time,,2,1414.885
+smooth,2 - 23:36,Close-up player or field referee,1416403,real-time,,2,1416.403
+smooth,2 - 23:38,Main camera center,1418707,real-time,,2,1418.707
+logo,2 - 23:41,Close-up player or field referee,1421383,real-time,,2,1421.383
+smooth,2 - 23:46,Main behind the goal,1426673,replay,"{'half': '2', 'label': 'Offside', 'position': '1302513', 'team': 'home', 'time': '21:42', 'visibility': 'visible'}",2,1426.673
+smooth,2 - 23:53,Main camera left,1433388,replay,"{'half': '2', 'label': 'Offside', 'position': '1302513', 'team': 'home', 'time': '21:42', 'visibility': 'visible'}",2,1433.388
+smooth,2 - 24:01,Close-up player or field referee,1441864,replay,"{'half': '2', 'label': 'Offside', 'position': '1302513', 'team': 'home', 'time': '21:42', 'visibility': 'visible'}",2,1441.864
+smooth,2 - 24:05,Close-up player or field referee,1445827,replay,"{'half': '2', 'label': 'Offside', 'position': '1302513', 'team': 'home', 'time': '21:42', 'visibility': 'visible'}",2,1445.827
+smooth,2 - 24:12,Close-up player or field referee,1452361,replay,"{'half': '2', 'label': 'Shots on target', 'position': '1344010', 'team': 'away', 'time': '22:24', 'visibility': 'visible'}",2,1452.361
+logo,2 - 24:17,Close-up behind the goal,1457928,replay,"{'half': '2', 'label': 'Shots on target', 'position': '1344010', 'team': 'away', 'time': '22:24', 'visibility': 'visible'}",2,1457.928
+smooth,2 - 24:21,Main camera center,1461254,real-time,,2,1461.254
+abrupt,2 - 24:24,Close-up player or field referee,1464227,real-time,,2,1464.227
+smooth,2 - 24:26,Close-up player or field referee,1466722,real-time,,2,1466.722
+smooth,2 - 24:32,Close-up player or field referee,1472197,real-time,,2,1472.197
+smooth,2 - 24:37,Other,1477381,real-time,,2,1477.381
+smooth,2 - 25:08,Main camera center,1508363,real-time,,2,1508.363
+smooth,2 - 25:09,Close-up player or field referee,1509965,real-time,,2,1509.965
+smooth,2 - 26:19,Main camera center,1579368,real-time,,2,1579.368
+smooth,2 - 26:20,Close-up player or field referee,1580931,real-time,,2,1580.931
+abrupt,2 - 26:27,Main camera center,1587415,real-time,,2,1587.415
+abrupt,2 - 26:30,Close-up player or field referee,1590847,real-time,,2,1590.847
+abrupt,2 - 26:31,Close-up side staff,1591995,real-time,,2,1591.995
+abrupt,2 - 27:15,Main camera center,1635364,real-time,,2,1635.364
+abrupt,2 - 27:17,Close-up player or field referee,1637051,real-time,,2,1637.051
+smooth,2 - 27:19,Close-up side staff,1639016,real-time,,2,1639.016
+abrupt,2 - 27:20,Public,1640067,real-time,,2,1640.067
+smooth,2 - 27:21,Close-up player or field referee,1641500,real-time,,2,1641.5
+abrupt,2 - 27:22,Close-up player or field referee,1642584,real-time,,2,1642.584
+abrupt,2 - 27:24,Close-up player or field referee,1644398,real-time,,2,1644.398
+smooth,2 - 27:26,Public,1646196,real-time,,2,1646.196
+abrupt,2 - 27:28,Close-up player or field referee,1648480,real-time,,2,1648.48
+smooth,2 - 27:30,Public,1650275,real-time,,2,1650.275
+abrupt,2 - 27:33,Close-up side staff,1653110,real-time,,2,1653.11
+abrupt,2 - 27:34,Close-up player or field referee,1654878,real-time,,2,1654.878
+abrupt,2 - 27:35,Public,1655988,real-time,,2,1655.988
+logo,2 - 27:41,Close-up player or field referee,1661265,real-time,,2,1661.265
+smooth,2 - 27:48,Main behind the goal,1668656,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1668.656
+smooth,2 - 27:54,Close-up player or field referee,1674237,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1674.237
+smooth,2 - 28:03,Close-up behind the goal,1683515,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1683.515
+smooth,2 - 28:08,Close-up player or field referee,1688838,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1688.838
+smooth,2 - 28:19,Close-up behind the goal,1699101,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1699.101
+smooth,2 - 28:25,Close-up side staff,1705453,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1705.453
+smooth,2 - 28:29,Close-up player or field referee,1709849,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1709.849
+smooth,2 - 28:33,Close-up player or field referee,1713473,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1713.473
+logo,2 - 28:38,Close-up behind the goal,1718369,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,1718.369
+abrupt,2 - 28:49,Main camera center,1729651,real-time,,2,1729.651
+abrupt,2 - 28:55,Close-up player or field referee,1735653,real-time,,2,1735.653
+abrupt,2 - 28:58,Main camera center,1738248,real-time,,2,1738.248
+abrupt,2 - 29:00,Inside the goal,1740602,real-time,,2,1740.602
+smooth,2 - 29:08,Close-up corner,1748329,real-time,,2,1748.329
+smooth,2 - 29:18,Main camera center,1758996,real-time,,2,1758.996
+smooth,2 - 29:20,Close-up player or field referee,1760906,real-time,,2,1760.906
+smooth,2 - 29:35,Main camera center,1775653,real-time,,2,1775.653
+abrupt,2 - 29:38,Close-up player or field referee,1778292,real-time,,2,1778.292
+logo,2 - 29:42,Close-up side staff,1782721,real-time,,2,1782.721
+logo,2 - 29:50,Main camera left,1790346,replay,"{'half': '2', 'label': 'Shots on target', 'position': '1773121', 'team': 'home', 'time': '29:33', 'visibility': 'visible'}",2,1790.346
+abrupt,2 - 30:33,Main camera center,1833205,real-time,,2,1833.205
+abrupt,2 - 30:35,Close-up player or field referee,1835440,real-time,,2,1835.44
+smooth,2 - 31:42,Main camera center,1902346,real-time,,2,1902.346
+smooth,2 - 31:44,Close-up player or field referee,1904429,real-time,,2,1904.429
+smooth,2 - 31:54,Main camera center,1914964,real-time,,2,1914.964
+smooth,2 - 31:57,Close-up player or field referee,1917055,real-time,,2,1917.055
+smooth,2 - 31:59,Close-up player or field referee,1919855,real-time,,2,1919.855
+smooth,2 - 32:01,Close-up player or field referee,1921427,real-time,,2,1921.427
+smooth,2 - 32:03,Close-up side staff,1923280,real-time,,2,1923.28
+abrupt,2 - 32:05,Public,1925128,real-time,,2,1925.128
+smooth,2 - 32:06,Close-up player or field referee,1926568,real-time,,2,1926.568
+smooth,2 - 32:09,Close-up player or field referee,1929831,real-time,,2,1929.831
+smooth,2 - 32:11,Close-up side staff,1931649,real-time,,2,1931.649
+abrupt,2 - 32:16,Close-up player or field referee,1936051,real-time,,2,1936.051
+abrupt,2 - 32:18,Public,1938815,real-time,,2,1938.815
+smooth,2 - 32:20,Close-up player or field referee,1940511,real-time,,2,1940.511
+smooth,2 - 32:22,Public,1942414,real-time,,2,1942.414
+abrupt,2 - 32:23,Close-up player or field referee,1943277,real-time,,2,1943.277
+abrupt,2 - 32:25,Close-up player or field referee,1945606,real-time,,2,1945.606
+logo,2 - 32:30,Close-up player or field referee,1950622,real-time,,2,1950.622
+smooth,2 - 32:37,Close-up player or field referee,1957520,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,1957.52
+smooth,2 - 32:41,Close-up player or field referee,1961907,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,1961.907
+smooth,2 - 32:52,Close-up player or field referee,1972816,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,1972.816
+smooth,2 - 33:01,Close-up side staff,1981124,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,1981.124
+smooth,2 - 33:10,Close-up player or field referee,1990359,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,1990.359
+logo,2 - 33:21,Close-up player or field referee,2001772,replay,"{'half': '2', 'label': 'Foul', 'position': '1910333', 'team': 'home', 'time': '31:50', 'visibility': 'visible'}",2,2001.772
+smooth,2 - 33:47,Main camera center,2027086,real-time,,2,2027.086
+abrupt,2 - 33:50,Close-up player or field referee,2030557,real-time,,2,2030.557
+logo,2 - 33:54,Close-up side staff,2034185,real-time,,2,2034.185
+smooth,2 - 34:01,Close-up behind the goal,2041482,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,2041.482
+smooth,2 - 34:03,Close-up player or field referee,2043275,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,2043.275
+smooth,2 - 34:05,Close-up player or field referee,2045365,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,2045.365
+smooth,2 - 34:07,Close-up player or field referee,2047537,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,2047.537
+logo,2 - 34:11,Close-up player or field referee,2051165,replay,"{'half': '2', 'label': 'Goal', 'position': '1633647', 'team': 'away', 'time': '27:13', 'visibility': 'visible'}",2,2051.165
+smooth,2 - 34:55,Main camera center,2095463,real-time,,2,2095.463
+logo,2 - 34:58,Close-up player or field referee,2098336,real-time,,2,2098.336
+abrupt,2 - 35:06,Other,2106507,real-time,,2,2106.507
+abrupt,2 - 35:11,Other,2111302,real-time,,2,2111.302
+abrupt,2 - 35:16,Main camera center,2116996,real-time,,2,2116.996
+abrupt,2 - 35:19,Close-up player or field referee,2119719,real-time,,2,2119.719
+smooth,2 - 35:21,Close-up side staff,2121874,real-time,,2,2121.874
+abrupt,2 - 35:37,Main camera center,2137972,real-time,,2,2137.972
+abrupt,2 - 35:40,Close-up player or field referee,2140786,real-time,,2,2140.786
+abrupt,2 - 35:45,Close-up player or field referee,2145658,real-time,,2,2145.658
+logo,2 - 35:48,Close-up player or field referee,2148666,real-time,,2,2148.666
+smooth,2 - 35:54,Close-up player or field referee,2154021,replay,"{'half': '2', 'label': 'Foul', 'position': '2133348', 'team': 'home', 'time': '35:33', 'visibility': 'visible'}",2,2154.021
+smooth,2 - 36:02,Close-up player or field referee,2162183,replay,"{'half': '2', 'label': 'Foul', 'position': '2133348', 'team': 'home', 'time': '35:33', 'visibility': 'visible'}",2,2162.183
+smooth,2 - 36:10,Close-up player or field referee,2170898,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '2114599', 'team': 'not applicable', 'time': '35:14', 'visibility': 'not applicable'}",2,2170.898
+logo,2 - 36:14,Close-up player or field referee,2174447,replay,"{'half': '2', 'label': 'Ball out of play', 'position': '2114599', 'team': 'not applicable', 'time': '35:14', 'visibility': 'not applicable'}",2,2174.447
+smooth,2 - 36:17,Main camera center,2177856,real-time,,2,2177.856
+abrupt,2 - 36:19,Close-up player or field referee,2179498,real-time,,2,2179.498
+smooth,2 - 36:47,Main camera center,2207179,real-time,,2,2207.179
+smooth,2 - 36:51,Close-up player or field referee,2211551,real-time,,2,2211.551
+logo,2 - 36:55,Main camera center,2215203,real-time,,2,2215.203
+smooth,2 - 36:59,Close-up player or field referee,2219149,replay,"{'half': '2', 'label': 'Foul', 'position': '2203269', 'team': 'home', 'time': '36:43', 'visibility': 'visible'}",2,2219.149
+logo,2 - 36:59,Close-up player or field referee,2219884,replay,"{'half': '2', 'label': 'Foul', 'position': '2203269', 'team': 'home', 'time': '36:43', 'visibility': 'visible'}",2,2219.884
+smooth,2 - 37:19,Main camera center,2239190,real-time,,2,2239.19
+abrupt,2 - 37:22,Close-up player or field referee,2242047,real-time,,2,2242.047
+logo,2 - 37:26,Close-up player or field referee,2246445,real-time,,2,2246.445
+abrupt,2 - 37:36,Other,2256493,real-time,,2,2256.493
+abrupt,2 - 37:43,Main camera center,2263893,real-time,,2,2263.893
+abrupt,2 - 37:47,Close-up side staff,2267090,real-time,,2,2267.09
+smooth,2 - 37:56,Main camera center,2276140,real-time,,2,2276.14
+abrupt,2 - 37:58,Close-up player or field referee,2278830,real-time,,2,2278.83
+logo,2 - 38:03,Close-up player or field referee,2283853,real-time,,2,2283.853
+logo,2 - 38:09,Close-up player or field referee,2289623,replay,"{'half': '2', 'label': 'Foul', 'position': '2271375', 'team': 'home', 'time': '37:51', 'visibility': 'visible'}",2,2289.623
+smooth,2 - 38:12,Main camera center,2292053,real-time,,2,2292.053
+smooth,2 - 38:18,Close-up behind the goal,2298543,real-time,,2,2298.543
+smooth,2 - 38:21,Close-up player or field referee,2301754,real-time,,2,2301.754
+smooth,2 - 38:39,Main camera center,2319192,real-time,,2,2319.192
+abrupt,2 - 38:40,Close-up player or field referee,2320786,real-time,,2,2320.786
+abrupt,2 - 38:51,Main camera center,2331722,real-time,,2,2331.722
+logo,2 - 38:57,Close-up player or field referee,2337812,real-time,,2,2337.812
+logo,2 - 39:02,Close-up player or field referee,2342320,replay,"{'half': '2', 'label': 'Shots on target', 'position': '2329139', 'team': 'home', 'time': '38:49', 'visibility': 'visible'}",2,2342.32
+smooth,2 - 39:28,Main camera center,2368647,real-time,,2,2368.647
+abrupt,2 - 39:31,Close-up side staff,2371798,real-time,,2,2371.798
+abrupt,2 - 40:03,Main camera center,2403610,real-time,,2,2403.61
+smooth,2 - 40:04,Close-up player or field referee,2404915,real-time,,2,2404.915
+abrupt,2 - 40:07,Close-up player or field referee,2407356,real-time,,2,2407.356
+abrupt,2 - 40:08,Close-up side staff,2408466,real-time,,2,2408.466
+smooth,2 - 40:09,Close-up player or field referee,2409956,real-time,,2,2409.956
+smooth,2 - 40:13,Close-up player or field referee,2413667,real-time,,2,2413.667
+abrupt,2 - 40:18,Close-up player or field referee,2418709,real-time,,2,2418.709
+abrupt,2 - 40:19,Public,2419694,real-time,,2,2419.694
+abrupt,2 - 40:20,Close-up side staff,2420799,real-time,,2,2420.799
+abrupt,2 - 40:22,Public,2422494,real-time,,2,2422.494
+smooth,2 - 40:25,Close-up player or field referee,2425764,real-time,,2,2425.764
+smooth,2 - 40:27,Close-up side staff,2427469,real-time,,2,2427.469
+logo,2 - 40:30,Close-up player or field referee,2430665,real-time,,2,2430.665
+smooth,2 - 40:39,Main camera left,2439804,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2439.804
+smooth,2 - 40:46,Close-up behind the goal,2446904,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2446.904
+smooth,2 - 40:56,Close-up player or field referee,2456902,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2456.902
+smooth,2 - 41:03,Close-up player or field referee,2463310,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2463.31
+logo,2 - 41:08,Close-up player or field referee,2468988,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2468.988
+smooth,2 - 41:11,Main camera center,2471978,real-time,,2,2471.978
+smooth,2 - 41:15,Public,2475095,real-time,,2,2475.095
+smooth,2 - 41:28,Main camera center,2488488,real-time,,2,2488.488
+abrupt,2 - 41:29,Close-up player or field referee,2489942,real-time,,2,2489.942
+smooth,2 - 41:40,Main camera center,2500962,real-time,,2,2500.962
+smooth,2 - 41:44,Close-up player or field referee,2504608,real-time,,2,2504.608
+smooth,2 - 41:45,Close-up side staff,2505427,real-time,,2,2505.427
+abrupt,2 - 41:52,Main camera center,2512318,real-time,,2,2512.318
+smooth,2 - 41:54,Close-up player or field referee,2514158,real-time,,2,2514.158
+logo,2 - 41:57,Close-up player or field referee,2517537,real-time,,2,2517.537
+smooth,2 - 42:06,Main camera left,2526601,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2526.601
+smooth,2 - 42:12,Close-up behind the goal,2532444,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2532.444
+logo,2 - 42:17,Close-up player or field referee,2537369,replay,"{'half': '2', 'label': 'Foul', 'position': '2508792', 'team': 'away', 'time': '41:48', 'visibility': 'visible'}",2,2537.369
+smooth,2 - 42:22,Main camera center,2542958,real-time,,2,2542.958
+abrupt,2 - 42:24,Close-up side staff,2544225,real-time,,2,2544.225
+smooth,2 - 42:26,Close-up player or field referee,2546346,real-time,,2,2546.346
+abrupt,2 - 42:28,Close-up player or field referee,2548916,real-time,,2,2548.916
+abrupt,2 - 43:06,Main camera center,2586606,real-time,,2,2586.606
+abrupt,2 - 43:08,Close-up player or field referee,2588494,real-time,,2,2588.494
+smooth,2 - 43:22,Main camera center,2602088,real-time,,2,2602.088
+smooth,2 - 43:25,Close-up player or field referee,2605211,real-time,,2,2605.211
+smooth,2 - 43:50,Main camera center,2630198,real-time,,2,2630.198
+smooth,2 - 43:51,Close-up player or field referee,2631787,real-time,,2,2631.787
+smooth,2 - 44:03,Main camera center,2643809,real-time,,2,2643.809
+smooth,2 - 44:07,Close-up player or field referee,2647889,real-time,,2,2647.889
+logo,2 - 44:10,Close-up player or field referee,2650407,real-time,,2,2650.407
+logo,2 - 44:17,Close-up behind the goal,2657614,replay,"{'half': '2', 'label': 'Shots on target', 'position': '2633351', 'team': 'home', 'time': '43:53', 'visibility': 'visible'}",2,2657.614
+smooth,2 - 45:39,Main camera center,2739093,real-time,,2,2739.093
+abrupt,2 - 45:41,Close-up player or field referee,2741991,real-time,,2,2741.991
+logo,2 - 45:44,Close-up player or field referee,2744565,real-time,,2,2744.565
+smooth,2 - 45:52,Main behind the goal,2752903,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2752.903
+smooth,2 - 45:58,Goal line technology camera,2758973,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2758.973
+smooth,2 - 46:03,Inside the goal,2763136,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2763.136
+smooth,2 - 46:07,Close-up behind the goal,2767435,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2767.435
+smooth,2 - 46:12,Close-up player or field referee,2772498,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2772.498
+logo,2 - 46:19,Close-up player or field referee,2779373,replay,"{'half': '2', 'label': 'Goal', 'position': '2402031', 'team': 'home', 'time': '40:02', 'visibility': 'visible'}",2,2779.373
+smooth,2 - 46:25,Main camera center,2785843,real-time,,2,2785.843
+abrupt,2 - 46:28,Close-up player or field referee,2788151,real-time,,2,2788.151
+abrupt,2 - 46:30,Close-up player or field referee,2790339,real-time,,2,2790.339
+abrupt,2 - 46:52,Main camera center,2812840,real-time,,2,2812.84
+abrupt,2 - 46:55,Close-up player or field referee,2815604,real-time,,2,2815.604
+smooth,2 - 46:56,Close-up side staff,2816641,real-time,,2,2816.641
+abrupt,2 - 46:58,Close-up player or field referee,2818545,real-time,,2,2818.545
+smooth,2 - 46:59,Close-up player or field referee,2819382,real-time,,2,2819.382
+smooth,2 - 47:00,Close-up player or field referee,2820463,real-time,,2,2820.463
+abrupt,2 - 47:02,Close-up player or field referee,2822266,real-time,,2,2822.266
+smooth,2 - 47:03,Close-up side staff,2823474,real-time,,2,2823.474
+smooth,2 - 47:05,Close-up side staff,2825060,real-time,,2,2825.06
+abrupt,2 - 47:06,Close-up player or field referee,2826035,real-time,,2,2826.035
+smooth,2 - 47:07,Close-up player or field referee,2827515,real-time,,2,2827.515
+abrupt,2 - 47:09,Public,2829473,real-time,,2,2829.473
+smooth,2 - 47:11,Close-up player or field referee,2831336,real-time,,2,2831.336
+smooth,2 - 47:13,Close-up player or field referee,2833103,real-time,,2,2833.103
+abrupt,2 - 47:14,Public,2834595,real-time,,2,2834.595
+abrupt,2 - 47:16,Public,2836403,real-time,,2,2836.403
+abrupt,2 - 47:17,Close-up player or field referee,2837686,real-time,,2,2837.686
+abrupt,2 - 47:19,Close-up player or field referee,2839645,real-time,,2,2839.645
+smooth,2 - 47:22,Close-up player or field referee,2842517,real-time,,2,2842.517
+logo,2 - 47:35,Close-up player or field referee,2855254,real-time,,2,2855.254
+smooth,2 - 47:50,Main behind the goal,2870939,replay,"{'half': '2', 'label': 'Goal', 'position': '2810204', 'team': 'away', 'time': '46:50', 'visibility': 'visible'}",2,2870.939
+smooth,2 - 48:05,Close-up player or field referee,2885452,replay,"{'half': '2', 'label': 'Goal', 'position': '2810204', 'team': 'away', 'time': '46:50', 'visibility': 'visible'}",2,2885.452
+smooth,2 - 48:15,Close-up behind the goal,2895580,replay,"{'half': '2', 'label': 'Goal', 'position': '2810204', 'team': 'away', 'time': '46:50', 'visibility': 'visible'}",2,2895.58
+abrupt,2 - 48:30,Main camera right,2910003,real-time,,2,2910.003

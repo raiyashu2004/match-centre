@@ -1,0 +1,151 @@
+{
+  "rules": {
+    "matches": 120,
+    "windows": 20396,
+    "rules": [
+      {
+        "key": "all",
+        "label": "All 10-min windows (baseline)",
+        "windows": 20396,
+        "share": 1.0,
+        "next5mUsShots": 0.6940576583643852,
+        "next5mThemShots": 0.6940576583643852,
+        "next5mUsEntries": 0.8318787997646597,
+        "next5mThemEntries": 0.8318787997646597
+      },
+      {
+        "key": "down",
+        "label": "One fewer player (red card)",
+        "windows": 510,
+        "share": 0.025004902922141595,
+        "next5mUsShots": 0.44313725490196076,
+        "next5mThemShots": 0.9627450980392157,
+        "next5mUsEntries": 0.3627450980392157,
+        "next5mThemEntries": 1.4490196078431372
+      },
+      {
+        "key": "dominant_lane_ge2",
+        "label": "2+ entries in one dominant lane",
+        "windows": 5226,
+        "share": 0.2562267111198274,
+        "next5mUsShots": 0.618828932261768,
+        "next5mThemShots": 0.8381171067738232,
+        "next5mUsEntries": 0.7014925373134329,
+        "next5mThemEntries": 1.1040949100650592
+      },
+      {
+        "key": "them_high_or_shots",
+        "label": "2+ flagged passes or 3+ shots conceded",
+        "windows": 13419,
+        "share": 0.6579231221808197,
+        "next5mUsShots": 0.6419256278411208,
+        "next5mThemShots": 0.7649601311573142,
+        "next5mUsEntries": 0.7511737089201878,
+        "next5mThemEntries": 0.932558312840003
+      },
+      {
+        "key": "lead_neg",
+        "label": "Trailing on scoreboard",
+        "windows": 5990,
+        "share": 0.29368503628162385,
+        "next5mUsShots": 0.7313856427378965,
+        "next5mThemShots": 0.6626043405676126,
+        "next5mUsEntries": 0.7784641068447412,
+        "next5mThemEntries": 0.9160267111853089
+      },
+      {
+        "key": "lead_pos_late",
+        "label": "Leading late (75'+)",
+        "windows": 1173,
+        "share": 0.05751127672092567,
+        "next5mUsShots": 0.6811594202898551,
+        "next5mThemShots": 0.8013640238704177,
+        "next5mUsEntries": 0.9889173060528559,
+        "next5mThemEntries": 0.8832054560954816
+      },
+      {
+        "key": "us_entries_no_shot",
+        "label": "2+ box entries with 0 shots",
+        "windows": 892,
+        "share": 0.043734065503039814,
+        "next5mUsShots": 0.718609865470852,
+        "next5mThemShots": 0.6827354260089686,
+        "next5mUsEntries": 0.9674887892376681,
+        "next5mThemEntries": 0.8374439461883408
+      },
+      {
+        "key": "us_low_entries",
+        "label": "Under 2 attacking entries",
+        "windows": 11516,
+        "share": 0.5646205138262405,
+        "next5mUsShots": 0.6101076762764849,
+        "next5mThemShots": 0.7532129211531782,
+        "next5mUsEntries": 0.6824418200764154,
+        "next5mThemEntries": 0.9149010072941993
+      },
+      {
+        "key": "us_entries_ge2",
+        "label": "2+ attacking entries",
+        "windows": 8880,
+        "share": 0.43537948617375954,
+        "next5mUsShots": 0.8029279279279279,
+        "next5mThemShots": 0.6173423423423423,
+        "next5mUsEntries": 1.0256756756756757,
+        "next5mThemEntries": 0.7242117117117117
+      }
+    ]
+  },
+  "cv": {
+    "frames": 646,
+    "pitchFrames": 480,
+    "nonPitchFrames": 166,
+    "boxes": 4422,
+    "candidates": 3514,
+    "rejected": 908,
+    "rejectedNonGreenFrame": 711,
+    "rejectedHeight": 730,
+    "framesOver22Candidates": 0,
+    "thresholds": [
+      {
+        "confidence": 0.25,
+        "boxes": 4422,
+        "boxShare": 1.0,
+        "candidates": 3514,
+        "candidateShare": 1.0,
+        "medianHeightPx": 18.945266723632805
+      },
+      {
+        "confidence": 0.4,
+        "boxes": 2808,
+        "boxShare": 0.6350067842605156,
+        "candidates": 2111,
+        "candidateShare": 0.6007398975526466,
+        "medianHeightPx": 20.07919311523436
+      },
+      {
+        "confidence": 0.5,
+        "boxes": 1822,
+        "boxShare": 0.4120307553143374,
+        "candidates": 1225,
+        "candidateShare": 0.34860557768924305,
+        "medianHeightPx": 21.432922363281257
+      },
+      {
+        "confidence": 0.65,
+        "boxes": 749,
+        "boxShare": 0.1693803708729082,
+        "candidates": 280,
+        "candidateShare": 0.0796812749003984,
+        "medianHeightPx": 24.038925170898438
+      },
+      {
+        "confidence": 0.75,
+        "boxes": 421,
+        "boxShare": 0.09520578923563998,
+        "candidates": 45,
+        "candidateShare": 0.012805919180421172,
+        "medianHeightPx": 27.331817626953125
+      }
+    ]
+  }
+}

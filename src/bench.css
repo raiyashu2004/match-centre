@@ -1,0 +1,748 @@
+/* Staff workspace */
+.benchscore,
+.benchscore > div,
+.timeline .clockline,
+.jumps,
+.ribbon,
+.labkey,
+.noterow,
+.calrow,
+.tagline > div,
+.feedrow,
+.flags {
+  display: flex;
+  align-items: center;
+}
+.benchscore {
+  justify-content: center;
+  gap: 30px;
+  min-height: 115px;
+}
+.benchscore .teamleft,
+.benchscore .teamright {
+  flex: 1;
+  gap: 20px;
+  font: 700 2.1rem/1 Barlow;
+}
+.benchscore .teamleft {
+  justify-content: flex-end;
+}
+.benchscore img {
+  height: 64px;
+  width: 64px;
+  object-fit: contain;
+}
+.benchscore .now {
+  flex-direction: column;
+  flex: none;
+  min-width: 125px;
+}
+.now strong {
+  font: 700 3.25rem/1.12 Barlow;
+  white-space: pre;
+}
+.now span {
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.09em;
+  color: var(--mint);
+  white-space: pre;
+}
+.coachtitle {
+  padding: 18px 0 14px;
+}
+.timeline {
+  padding: 16px 22px 12px;
+}
+.clockline {
+  gap: 17px;
+}
+.clockline .btn {
+  min-width: 96px;
+}
+.clockline strong {
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  min-width: 90px;
+  white-space: pre;
+}
+.timeline input {
+  flex: 1;
+  width: 100%;
+  margin: 0;
+}
+.timeline .toolrow {
+  padding-top: 10px;
+  gap: 12px;
+}
+.jumps {
+  gap: 5px;
+}
+.jumps button {
+  min-width: 42px;
+  height: 32px;
+  background: #f2f5f8;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  color: #46566c;
+}
+.jumps button.current {
+  color: white;
+  background: var(--green);
+}
+.jumps button:hover {
+  background: #d8eee6;
+  color: var(--green);
+}
+.timeline .chooser select {
+  padding-block: 6px;
+}
+.ribbon {
+  margin: 16px 0;
+  gap: 0;
+  align-items: stretch;
+}
+.ribbon > div {
+  min-width: 0;
+  padding: 1px 10px;
+  border-left: 1px solid #d3dce5;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: center;
+  justify-content: center;
+  gap: 1px;
+}
+.ribbon .stripTitle {
+  border: none;
+  text-align: left;
+  padding-left: 1px;
+  flex: 1.48;
+}
+.stripTitle b {
+  color: var(--green);
+  font-size: 0.92rem;
+}
+.ribbon > div:not(.stripTitle) b {
+  font-size: 1.06rem;
+  letter-spacing: -0.025em;
+}
+.deskgrid {
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+}
+#lab h3,
+.brief h2 {
+  font: 700 1.95rem/1.15 Barlow;
+  letter-spacing: 0;
+}
+.brief .panelhead {
+  min-height: 22px;
+  margin-bottom: 9px;
+}
+.brief p,
+#advice .instruction {
+  font-size: 0.96rem;
+  line-height: 1.53;
+}
+.brief h2 {
+  margin-bottom: 8px;
+}
+.instruction {
+  margin: 18px 0;
+  padding: 12px 15px;
+  border-left: 3px solid #11886c;
+  background: #eef7f3;
+  border-radius: 0 5px 5px 0;
+}
+.risk {
+  font-size: 0.87rem;
+  margin: 10px 0;
+}
+.risk b {
+  font-size: 0.875rem;
+  margin-right: 8px;
+}
+.risk p {
+  display: inline;
+  color: #45576a;
+}
+.othercalls {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+.othercalls small {
+  display: block;
+}
+.altcall {
+  display: block;
+  color: var(--green);
+  text-align: left;
+  padding-top: 8px;
+}
+.passpick {
+  margin: 13px 0 16px;
+}
+.passpick .chooser,
+.passpick select {
+  width: 100%;
+}
+.passpick select {
+  background: #f7f9fb;
+  text-overflow: ellipsis;
+}
+.labgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 144px;
+  gap: 21px;
+  align-items: center;
+}
+#target,
+#livePitch {
+  cursor: crosshair;
+  touch-action: none;
+  border-radius: 7px;
+}
+#livePitch {
+  touch-action: manipulation;
+}
+.labkey {
+  gap: 15px;
+  font-size: 0.785rem;
+  color: var(--muted);
+  padding-top: 10px;
+}
+.labkey span:before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #748ba2;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+}
+.labkey span:nth-child(2):before {
+  background: #54be8d;
+  border-color: #2a9464;
+}
+.labkey span:last-child:before {
+  background: #ffcb69;
+  border-color: #cf8c15;
+}
+.gauge b {
+  display: block;
+  font: 700 2.6rem/1 Barlow;
+  margin: 8px 0 1px;
+  color: #04654d;
+}
+.gauge b:nth-of-type(2) {
+  color: #a06000;
+  margin-top: 19px;
+}
+.gauge > small {
+  font-weight: bold;
+  color: #233954;
+}
+.gauge .textbtn {
+  margin-top: 14px;
+  font-size: 0.8rem;
+}
+.prompt,
+.diff {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  margin-top: 12px;
+  color: var(--muted);
+}
+.submetric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 5px;
+  font-size: 0.77rem;
+  color: var(--muted);
+}
+.flags {
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #41556e;
+}
+.flags button {
+  white-space: nowrap;
+}
+.noterow {
+  gap: 12px;
+  margin-top: 14px;
+}
+.noterow input,
+#mins,
+#secs {
+  padding: 10px 12px;
+  font-size: 0.92rem;
+  border: 1px solid #bdcbd7;
+  border-radius: 7px;
+  min-width: 0;
+  flex: 1;
+}
+.calrow {
+  gap: 14px;
+  font-size: 0.84rem;
+  margin: 10px 0;
+}
+.calrow span:first-child {
+  min-width: 68px;
+}
+.calrow > div {
+  flex: 1;
+}
+.calrow i {
+  display: block;
+  background: var(--blue);
+  height: 6px;
+  margin: 4px 0;
+  border-radius: 0 2px 2px 0;
+}
+.calrow i + i {
+  background: var(--green);
+}
+.calrow small {
+  min-width: 60px;
+}
+.tagline {
+  margin-top: 22px;
+}
+.tagline h4 {
+  margin-bottom: 10px;
+}
+.tagline > div {
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.tagline .btn {
+  border-color: #c6d7e7;
+  background: #f3f7ff;
+  font-size: 0.85rem;
+  min-height: 44px;
+  padding: 8px 13px;
+}
+.tagline + .tagline .btn {
+  border-color: #e8d5db;
+  background: #fff6f9;
+}
+.tagline .btn:active {
+  background: var(--navy);
+  color: white;
+}
+.liveTime {
+  font: 700 2.2rem/1 Barlow;
+}
+.feedrow {
+  justify-content: space-between;
+  font-size: 0.9rem;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.feedrow span {
+  flex: 1;
+  text-align: right;
+}
+#liveHelp {
+  max-width: 74%;
+}
+@media (max-width: 1050px) {
+  .labgrid {
+    grid-template-columns: minmax(0, 1fr) 105px;
+    gap: 14px;
+  }
+  .deskgrid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+  .ribbon small {
+    font-size: 0.76rem;
+  }
+  .ribbon > div {
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 900px) {
+  .deskgrid {
+    grid-template-columns: 1fr;
+  }
+  .ribbon .stripTitle {
+    flex: 1.28;
+  }
+  .ribbon .stripTitle b {
+    font-size: 0.8rem;
+  }
+  .labgrid {
+    grid-template-columns: minmax(0, 1fr) 133px;
+  }
+  .labkey {
+    gap: 12px;
+  }
+  .benchscore .teamleft,
+  .benchscore .teamright {
+    font-size: 1.72rem;
+  }
+  .benchscore {
+    gap: 17px;
+  }
+  .timeline .toolrow {
+    gap: 6px;
+  }
+  .jumps {
+    gap: 4px;
+  }
+  .jumps button {
+    min-width: 36px;
+  }
+  .ribbon > div:not(.stripTitle) b {
+    font-size: 0.94rem;
+  }
+}
+@media (max-width: 740px) {
+  .benchscore {
+    padding: 37px 0 15px;
+  }
+  .benchscore .teamleft,
+  .benchscore .teamright {
+    font-size: 1.45rem;
+    gap: 9px;
+  }
+  .benchscore .teamleft {
+    flex-direction: column-reverse;
+  }
+  .benchscore .teamright {
+    flex-direction: column;
+  }
+  .benchscore img {
+    width: 47px;
+    height: 50px;
+  }
+  .benchscore .now {
+    min-width: 91px;
+  }
+  .now span {
+    font-size: 0.66rem;
+  }
+  .now strong {
+    font-size: 2.4rem;
+  }
+  .ribbon {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 0;
+  }
+  .ribbon > div:nth-child(4) {
+    border: none;
+  }
+  .ribbon .stripTitle {
+    text-align: center;
+  }
+  .ribbon .stripTitle small {
+    font-size: 0.7rem;
+  }
+  .clockline {
+    gap: 8px;
+  }
+  .timeline {
+    padding: 13px;
+  }
+  .timeline .toolrow {
+    gap: 10px;
+  }
+  .timeline .chooser select {
+    font-size: 0.8rem;
+  }
+  .timeline .opts,
+  .jumps {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .jumps button {
+    flex: 1;
+    min-width: 0;
+  }
+  .timeline .opts label,
+  .timeline .opts select {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+  }
+  .clockline .btn {
+    min-width: 72px;
+    gap: 3px;
+    padding-inline: 6px;
+  }
+  .clockline strong {
+    font-size: 0.82rem;
+    min-width: auto;
+  }
+  .clockline .chooser select {
+    padding-left: 7px;
+    padding-right: 24px;
+  }
+  .clockline .chooser svg {
+    right: 6px;
+  }
+  .labgrid {
+    grid-template-columns: minmax(0, 1fr) 105px;
+  }
+  .coachtitle .seg button {
+    font-size: 0.8rem;
+  }
+  .coachtitle {
+    gap: 8px;
+  }
+  .deskgrid #advice {
+    grid-row: 1;
+  }
+  .coachtitle h2 {
+    font-size: 1.68rem;
+  }
+  .brief h2,
+  #lab h3 {
+    font-size: 1.7rem;
+  }
+  .noterow {
+    flex-wrap: wrap;
+  }
+  .calrow {
+    gap: 7px;
+    font-size: 0.77rem;
+  }
+  .calrow span:first-child {
+    min-width: 60px;
+  }
+  .calrow small {
+    min-width: 47px;
+    font-size: 0.71rem;
+  }
+}
+@media (max-width: 560px) {
+  #nav {
+    gap: 4px;
+  }
+  .benchscore {
+    gap: 4px;
+  }
+  .benchscore .teamleft,
+  .benchscore .teamright {
+    font-size: 1.24rem;
+  }
+  .labgrid {
+    display: block;
+  }
+  .gauge {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 10px;
+    margin-top: 14px;
+    align-items: center;
+  }
+  .gauge .textbtn {
+    margin: 0;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  #prob {
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+  }
+  #prob b {
+    grid-row: 1;
+    margin: 0;
+    font-size: 1.85rem;
+  }
+  .prompt,
+  .diff {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: right;
+  }
+  .diff {
+    grid-row: 3;
+    text-align: left;
+  }
+  .gauge #prob small {
+    grid-row: 2;
+  }
+  .clockline {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .clockline input {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .clockline strong {
+    text-align: center;
+  }
+  .clockline .chooser {
+    justify-self: end;
+  }
+  .ribbon .stripTitle b {
+    font-size: 0.78rem;
+  }
+  .ribbon .stripTitle small {
+    font-size: 0.68rem;
+  }
+  .coachtitle .seg button {
+    padding: 8px 9px;
+    font-size: 0.76rem;
+  }
+  #nav button {
+    font-size: 0.77rem !important;
+    padding: 0;
+    letter-spacing: -0.03em;
+  }
+  .isbench .hero:before {
+    opacity: 0.35;
+  }
+  .liveTime {
+    font-size: 1.84rem;
+  }
+  .noterow input {
+    flex-basis: 100%;
+  }
+  .tagline .btn {
+    flex: auto;
+  }
+  .labkey {
+    font-size: 0.74rem;
+  }
+  .btn {
+    font-size: 0.81rem;
+  }
+  .flags {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 370px) {
+  #nav button {
+    font-size: 0.7rem !important;
+  }
+  .coachtitle .seg button {
+    padding: 7px 6px;
+  }
+  .coachtitle h2 {
+    font-size: 1.5rem;
+  }
+  .now span {
+    font-size: 0.57rem;
+  }
+  .benchscore .teamleft,
+  .benchscore .teamright {
+    font-size: 1.15rem;
+  }
+}
+.manual .meta,
+.manual .benchscore img,
+.manual .download {
+  display: none;
+}
+.manual .benchscore {
+  padding: 14px 0;
+  min-height: 92px;
+}
+.manual .teamleft b:before,
+.manual .teamright b:before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 18px;
+  vertical-align: baseline;
+  background: #77b7ff;
+  margin-right: 9px;
+  border-radius: 2px;
+}
+.manual .teamright b:before {
+  background: #ff88a4;
+}
+.followName {
+  margin: 16px 0 0;
+}
+.progress {
+  height: 4px;
+  background: #e8edf2;
+  border-radius: 6px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+.progress i {
+  height: 100%;
+  background: var(--green);
+  display: block;
+}
+#reviewLive .checktable {
+  min-width: 0;
+  width: 100%;
+  font-size: 0.83rem;
+}
+#reviewLive .checktable :is(td, th) {
+  padding: 7px 5px;
+  text-align: right;
+  line-height: 1.45;
+}
+#reviewLive .checktable :is(td, th):first-child {
+  text-align: left;
+}
+#livePitch {
+  margin-top: 12px;
+  overflow: hidden;
+}
+.manual .deskgrid {
+  align-items: start;
+}
+@media (max-width: 740px) {
+  .manual .deskgrid {
+    display: flex;
+    flex-direction: column;
+  }
+  .manual .deskgrid > div {
+    width: 100%;
+  }
+  .manual .benchscore .teamleft,
+  .manual .benchscore .teamright {
+    font-size: 1.1rem;
+  }
+  .manual .teamleft b:before,
+  .manual .teamright b:before {
+    height: 13px;
+    width: 6px;
+    margin-right: 5px;
+  }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  #nav {
+    gap: 10px;
+    justify-content: space-between;
+  }
+  #nav button {
+    font-size: 0.85rem;
+    gap: 6px;
+  }
+}
+@media (min-width: 901px) and (max-width: 970px) {
+  #nav {
+    gap: 22px;
+  }
+}
+@media (max-width: 370px) {
+  .manual .teamleft b:before,
+  .manual .teamright b:before {
+    display: none;
+  }
+  .manual .benchscore .teamleft,
+  .manual .benchscore .teamright {
+    font-size: 1rem;
+  }
+}
