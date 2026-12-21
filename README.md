@@ -7,7 +7,7 @@ At 85:01 Madrid have just equalised. They have ten players. Do you send another 
 
 Match Centre pauses there so an analyst can explore the evidence, discuss the trade-off and record a decision before seeing what happened. A separate tagging mode lets staff try the same workflow during a different match.
 
-[Live dashboard](https://raiyashu2004.github.io/match-centre/) · [Offline dashboard](dist/index.html) · [Coaching walkthrough](docs/COACHING.md) · [Model evaluation](docs/MODEL_CARD.md) · [Reproduction guide](docs/REPRODUCE.md) · [Data and credits](CREDITS.md) · [Match report](assets/Post_Match_Report.pdf)
+[Live dashboard](https://achintya.codes/match-centre/) · [Offline dashboard](dist/index.html) · [Coaching walkthrough](docs/COACHING.md) · [Model evaluation](docs/MODEL_CARD.md) · [Reproduction guide](docs/REPRODUCE.md) · [Data and credits](CREDITS.md) · [Match report](assets/Post_Match_Report.pdf)
 
 ## Run locally
 
